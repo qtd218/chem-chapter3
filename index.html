@@ -1,0 +1,2366 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="blue" data-dark="false">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第三章 · 物质的性质与转化 | 鲁科版化学必修第一册</title>
+<style>
+/* ===== 主题变量 ===== */
+:root{
+  --accent:#26456e;
+  --accent-2:#3a5f8f;
+  --accent-soft:#dce8f4;
+  --accent-softer:#eef4fa;
+  --bg:#e3ecf5;
+  --card:#fbfdff;
+  --ink:#1c2a3a;
+  --muted:#5b7189;
+  --line:#c5d7e8;
+  --line-soft:#dbe6f1;
+  color-scheme:light;
+}
+:root[data-dark="true"]{
+  --accent:#6ea0d8;
+  --accent-2:#84b2e0;
+  --accent-soft:#243a52;
+  --accent-softer:#16273a;
+  --bg:#0d1622;
+  --card:#152132;
+  --ink:#dce8f5;
+  --muted:#8fa5ba;
+  --line:#26394e;
+  --line-soft:#1c2c3e;
+  color-scheme:dark;
+}
+
+/* 橙色 */
+:root[data-theme="orange"]:not([data-dark="true"]){
+  --accent:#a04a1f;--accent-2:#c26a3a;--accent-soft:#f5e0d0;--accent-softer:#faf0e7;
+  --bg:#f6ece2;--card:#fffbf7;--ink:#2e1e15;--muted:#8a6b57;--line:#e6cfbb;--line-soft:#f0e2d3;
+}
+:root[data-theme="orange"][data-dark="true"]{
+  --accent:#e8955c;--accent-2:#f0a97a;--accent-soft:#3a2a1f;--accent-softer:#231a13;
+  --bg:#1a120c;--card:#221812;--ink:#f5e8dc;--muted:#a88d78;--line:#3a2a1f;--line-soft:#2c2018;
+}
+
+/* 绿色 */
+:root[data-theme="green"]:not([data-dark="true"]){
+  --accent:#1e6b3a;--accent-2:#2a8a4f;--accent-soft:#d4ebd9;--accent-softer:#e9f5ec;
+  --bg:#e1f0e4;--card:#f9fdf9;--ink:#122b19;--muted:#4f7a5e;--line:#bdd9c4;--line-soft:#d5e8d9;
+}
+:root[data-theme="green"][data-dark="true"]{
+  --accent:#4fa870;--accent-2:#6bc08a;--accent-soft:#1f3a29;--accent-softer:#14291c;
+  --bg:#0e1a12;--card:#152620;--ink:#dff0e4;--muted:#7ea58b;--line:#264a33;--line-soft:#1a3323;
+}
+
+/* 紫色 */
+:root[data-theme="purple"]:not([data-dark="true"]){
+  --accent:#5a3a8a;--accent-2:#7450a8;--accent-soft:#e0d4f0;--accent-softer:#f0e9f8;
+  --bg:#eae1f5;--card:#fcfaff;--ink:#211633;--muted:#76608f;--line:#d1bfe6;--line-soft:#e2d5f0;
+}
+:root[data-theme="purple"][data-dark="true"]{
+  --accent:#a888d8;--accent-2:#bc9eea;--accent-soft:#2e2043;--accent-softer:#1e1530;
+  --bg:#150e22;--card:#1c1430;--ink:#eae2f5;--muted:#9d8bb8;--line:#3a2c50;--line-soft:#2a2040;
+}
+
+/* 粉色 */
+:root[data-theme="pink"]:not([data-dark="true"]){
+  --accent:#a03860;--accent-2:#c04a74;--accent-soft:#f5d4e0;--accent-softer:#fae9ef;
+  --bg:#f5e1ea;--card:#fffafc;--ink:#2e1520;--muted:#8a5a70;--line:#e6c0d0;--line-soft:#f0d5e0;
+}
+:root[data-theme="pink"][data-dark="true"]{
+  --accent:#e878a0;--accent-2:#f090b4;--accent-soft:#3a1f2c;--accent-softer:#24141e;
+  --bg:#1a0e14;--card:#22141c;--ink:#f5e0e8;--muted:#a87890;--line:#3a2430;--line-soft:#2c1a24;
+}
+
+/* 黄色 */
+:root[data-theme="yellow"]:not([data-dark="true"]){
+  --accent:#8a6a10;--accent-2:#a8841a;--accent-soft:#f0e2b8;--accent-softer:#f8f0d8;
+  --bg:#f5eed6;--card:#fffdf5;--ink:#2e2410;--muted:#8a7a4a;--line:#e6d8a8;--line-soft:#f0e6c4;
+}
+:root[data-theme="yellow"][data-dark="true"]{
+  --accent:#e8c84a;--accent-2:#f0d468;--accent-soft:#3a3018;--accent-softer:#241e10;
+  --bg:#1a1610;--card:#221d14;--ink:#f5eed6;--muted:#a89868;--line:#3a3220;--line-soft:#2c2618;
+}
+
+/* 红色 */
+:root[data-theme="red"]:not([data-dark="true"]){
+  --accent:#9a2828;--accent-2:#bc3a3a;--accent-soft:#f0d0d0;--accent-softer:#f8e7e7;
+  --bg:#f5e0e0;--card:#fffafa;--ink:#2e1515;--muted:#8a5a5a;--line:#e6bdbd;--line-soft:#f0d5d5;
+}
+:root[data-theme="red"][data-dark="true"]{
+  --accent:#e86868;--accent-2:#f08080;--accent-soft:#3a1f1f;--accent-softer:#241414;
+  --bg:#1a0e0e;--card:#221414;--ink:#f5e0e0;--muted:#a87878;--line:#3a2424;--line-soft:#2c1a1a;
+}
+
+/* 青色 */
+:root[data-theme="cyan"]:not([data-dark="true"]){
+  --accent:#1a6a7a;--accent-2:#268696;--accent-soft:#cfe6ec;--accent-softer:#e4f2f5;
+  --bg:#ddeef2;--card:#f9fdfe;--ink:#0f2a30;--muted:#4a7a85;--line:#b5d5de;--line-soft:#cde4ea;
+}
+:root[data-theme="cyan"][data-dark="true"]{
+  --accent:#4ab8c8;--accent-2:#68c8d8;--accent-soft:#1a3a40;--accent-softer:#102630;
+  --bg:#0c181c;--card:#122428;--ink:#dff0f5;--muted:#78a5ae;--line:#224a52;--line-soft:#1a3a40;
+}
+
+/* 黑色（暗色对调） */
+:root[data-theme="black"]:not([data-dark="true"]){
+  --accent:#1a1a1a;--accent-2:#3a3a3a;--accent-soft:#dcdcdc;--accent-softer:#efefef;
+  --bg:#f0f0f0;--card:#ffffff;--ink:#0a0a0a;--muted:#6a6a6a;--line:#d0d0d0;--line-soft:#e5e5e5;
+}
+:root[data-theme="black"][data-dark="true"]{
+  --accent:#e8e8e8;--accent-2:#cccccc;--accent-soft:#333333;--accent-softer:#1f1f1f;
+  --bg:#0a0a0a;--card:#181818;--ink:#f5f5f5;--muted:#a0a0a0;--line:#333333;--line-soft:#222222;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  transition:background .2s,color .2s;
+}
+.app{max-width:1080px;margin:0 auto;padding:0 20px 70px}
+
+/* ---------- 顶部 ---------- */
+.topbar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;
+  padding:22px 0 18px;
+  border-bottom:1px solid var(--line);
+}
+.brand{display:flex;align-items:center;gap:14px}
+.brand-mark{
+  width:44px;height:44px;border-radius:12px;
+  background:var(--accent);
+  color:var(--card);font-weight:700;font-size:1.15rem;
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+  transition:background .2s,color .2s;
+}
+.brand-text h1{
+  margin:0;font-size:1.28rem;font-weight:700;letter-spacing:.3px;
+  color:var(--accent);
+}
+.brand-text p{
+  margin:2px 0 0;font-size:.82rem;color:var(--muted);
+}
+.topbar-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+/* ---------- 按钮 ---------- */
+.btn{
+  border:1px solid var(--line);
+  background:var(--card);
+  color:var(--accent);
+  padding:9px 18px;
+  border-radius:10px;
+  font-size:.86rem;
+  font-weight:500;
+  font-family:inherit;
+  cursor:pointer;
+  transition:background .15s,border-color .15s,color .15s;
+  white-space:nowrap;
+}
+.btn:hover{
+  border-color:var(--accent);
+  background:var(--accent-softer);
+}
+.btn:active{
+  background:var(--accent);
+  border-color:var(--accent);
+  color:var(--card);
+}
+.btn.small{padding:6px 14px;font-size:.8rem}
+
+.theme-select{
+  border:1px solid var(--line);
+  background:var(--card);
+  color:var(--accent);
+  padding:9px 12px;
+  border-radius:10px;
+  font-size:.86rem;
+  font-family:inherit;
+  cursor:pointer;
+  transition:background .15s,border-color .15s;
+}
+.theme-select:hover{border-color:var(--accent);background:var(--accent-softer)}
+.theme-select:focus{outline:2px solid var(--accent);outline-offset:1px}
+
+/* ---------- 标签页 ---------- */
+.tabs{display:flex;gap:8px;padding:18px 0 0}
+.tab{
+  border:1px solid var(--line);
+  background:var(--card);
+  color:var(--muted);
+  padding:8px 22px;
+  border-radius:10px;
+  font-size:.88rem;
+  font-family:inherit;
+  cursor:pointer;
+  transition:background .15s,border-color .15s,color .15s;
+}
+.tab:hover{color:var(--accent);border-color:var(--accent)}
+.tab.active{
+  background:var(--accent);
+  border-color:var(--accent);
+  color:var(--card);
+  font-weight:500;
+}
+
+/* ---------- 视图 ---------- */
+.view{display:none;padding-top:22px}
+.view.active{display:block}
+
+/* ---------- 提示文字（居中无框） ---------- */
+.hint-bar{
+  text-align:center;
+  font-size:.86rem;
+  color:var(--muted);
+  margin:0 0 4px;
+  padding:0;
+  border:none;
+  background:none;
+  letter-spacing:.2px;
+}
+.intro-tip{
+  text-align:center;
+  font-size:.76rem;
+  color:var(--muted);
+  margin:0 0 20px;
+  letter-spacing:.2px;
+  opacity:.88;
+}
+
+/* ---------- 反应清单 ---------- */
+.group{margin-bottom:34px}
+.group-head{
+  display:flex;align-items:baseline;gap:12px;
+  margin-bottom:14px;padding-bottom:10px;
+  border-bottom:2px solid var(--line);
+}
+.group-title{
+  margin:0;font-size:1.08rem;font-weight:700;
+  color:var(--accent);
+}
+.group-sub{font-size:.78rem;color:var(--muted)}
+.group-count{
+  margin-left:auto;
+  font-size:.76rem;color:var(--muted);
+  background:var(--accent-softer);
+  padding:3px 10px;border-radius:8px;
+}
+.reaction-row{
+  display:grid;
+  grid-template-columns:1.05fr 1fr;
+  gap:18px;
+  padding:14px 16px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  margin-bottom:9px;
+  cursor:pointer;
+  background:var(--card);
+  transition:border-color .15s,background .15s;
+}
+.reaction-row:hover{
+  border-color:var(--accent);
+  background:var(--accent-softer);
+}
+.reaction-row:active{
+  background:var(--accent-soft);
+  border-color:var(--accent);
+}
+.reaction-row.active{
+  border-color:var(--accent);
+  background:var(--accent-softer);
+}
+.reaction-eq{
+  font-family:"Cambria Math","Times New Roman",serif;
+  font-size:.9rem;font-weight:500;color:var(--ink);
+  word-break:break-word;
+}
+.reaction-phen{
+  font-size:.84rem;color:var(--muted);line-height:1.55;
+}
+.adv-badge{
+  display:inline-block;
+  font-size:.66rem;font-weight:600;
+  padding:1px 7px;border-radius:5px;
+  background:var(--accent-soft);
+  color:var(--accent);
+  margin-left:8px;vertical-align:middle;
+  letter-spacing:.3px;
+}
+@media(max-width:760px){
+  .reaction-row{grid-template-columns:1fr;gap:6px}
+}
+
+/* ---------- 横屏分栏 ---------- */
+body.landscape #view-list.active{
+  display:grid;
+  grid-template-columns:minmax(300px, 1fr) minmax(380px, 1.05fr);
+  gap:20px;
+  align-items:start;
+}
+body.landscape .list-pane{
+  max-height:calc(100vh - 140px);
+  overflow-y:auto;
+  padding-right:6px;
+}
+body.landscape .detail-pane{
+  display:block;
+  position:sticky;
+  top:16px;
+  max-height:calc(100vh - 140px);
+  overflow-y:auto;
+  padding:20px 22px;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+}
+body.landscape .reaction-row{
+  grid-template-columns:1fr;
+  gap:5px;
+  padding:12px 14px;
+}
+.detail-pane{display:none}
+.pane-head{margin-bottom:14px}
+.modal-body .pane-head{display:none}
+
+/* ---------- 复习卡片 ---------- */
+.card-section{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:20px 22px;
+  margin-bottom:18px;
+}
+.card-section .sec-head{
+  display:flex;align-items:center;gap:10px;
+  margin-bottom:14px;
+}
+.sec-tag{
+  font-size:.72rem;font-weight:600;
+  padding:3px 10px;border-radius:8px;
+  background:var(--accent-soft);color:var(--accent);
+}
+.sec-title{margin:0;font-size:1.05rem;font-weight:700;color:var(--accent)}
+.card-table{width:100%;border-collapse:collapse;font-size:.84rem}
+.card-table th{
+  text-align:left;padding:9px 10px;
+  background:var(--accent-softer);color:var(--muted);
+  font-weight:600;font-size:.76rem;
+  border-bottom:1px solid var(--line);
+  white-space:nowrap;
+}
+.card-table td{
+  padding:9px 10px;border-bottom:1px solid var(--line-soft);
+  vertical-align:top;
+}
+.card-table tr:last-child td{border-bottom:none}
+.card-table .eq{
+  font-family:"Cambria Math","Times New Roman",serif;
+  font-size:.86rem;color:var(--ink);
+}
+
+/* ---------- 练习题 ---------- */
+.quiz-box{
+  margin-top:42px;
+  border-top:1px solid var(--line);
+  padding-top:24px;
+}
+.quiz-head{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-bottom:6px;
+}
+.quiz-head h2{margin:0;font-size:1.05rem;font-weight:700;color:var(--accent)}
+.quiz-hint{font-size:.8rem;color:var(--muted);margin-bottom:18px}
+.quiz-item{
+  padding:14px 0;
+  border-bottom:1px solid var(--line-soft);
+}
+.quiz-item:last-child{border-bottom:none}
+.q-text{
+  font-weight:600;font-size:.92rem;
+  margin-bottom:10px;
+  font-family:"Cambria Math","Times New Roman",serif;
+}
+.q-text .q-num{font-family:inherit;color:var(--accent);margin-right:4px}
+.options{display:grid;gap:6px}
+.opt{
+  display:flex;align-items:flex-start;gap:9px;
+  padding:8px 12px;border-radius:9px;
+  cursor:pointer;font-size:.85rem;
+  border:1px solid transparent;
+  transition:.12s;color:var(--ink);
+}
+.opt:hover{background:var(--accent-softer)}
+.opt input{margin-top:3px;accent-color:var(--accent);flex-shrink:0}
+.opt.correct{background:#e4f2e6;border-color:#9ec9a5}
+.opt.wrong{background:#f6e3e3;border-color:#d9a5a5}
+.feedback{margin-top:7px;font-size:.82rem;font-weight:600}
+.feedback.ok{color:#2f7a48}
+.feedback.no{color:#a23c3c}
+
+:root[data-dark="true"] .opt.correct{background:#1f3a29;border-color:#2e6b45}
+:root[data-dark="true"] .opt.wrong{background:#3a1f1f;border-color:#6b3a3a}
+:root[data-dark="true"] .feedback.ok{color:#4fa870}
+:root[data-dark="true"] .feedback.no{color:#e86868}
+
+/* ---------- 模态框 ---------- */
+.modal-mask{
+  position:fixed;inset:0;
+  background:rgba(15,23,42,.45);
+  display:none;
+  align-items:center;justify-content:center;
+  padding:20px;
+  z-index:1000;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:16px;
+  width:100%;
+  max-width:720px;
+  max-height:92vh;
+  overflow-y:auto;
+  animation:modalIn .2s ease;
+}
+@keyframes modalIn{
+  from{opacity:0;transform:translateY(10px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.modal-head{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 24px;
+  border-bottom:1px solid var(--line);
+  position:sticky;top:0;background:var(--card);z-index:2;
+}
+.modal-tag{
+  font-size:.76rem;font-weight:600;
+  padding:4px 12px;border-radius:8px;
+  background:var(--accent-soft);color:var(--accent);
+}
+.modal-close{
+  border:none;background:var(--accent-softer);
+  width:32px;height:32px;border-radius:9px;
+  font-size:1.25rem;line-height:1;
+  color:var(--muted);cursor:pointer;
+  transition:.15s;
+}
+.modal-close:hover{background:var(--accent-soft);color:var(--ink)}
+.modal-close:active{background:var(--accent);color:var(--card)}
+.modal-body{padding:6px 24px 26px}
+
+/* ---------- 详析 ---------- */
+.detail-eq{
+  font-family:"Cambria Math","Times New Roman",serif;
+  font-size:1.1rem;font-weight:600;
+  line-height:1.7;
+  padding:14px 18px;
+  background:var(--accent-softer);
+  border-radius:10px;
+  border-left:4px solid var(--accent);
+  margin:18px 0;
+  word-break:break-word;
+  color:var(--accent);
+}
+.detail-anim{
+  border:1px solid var(--line);
+  border-radius:12px;
+  overflow:hidden;
+  position:relative;
+  background:var(--card);
+  margin-bottom:22px;
+}
+.anim-canvas{width:100%;height:230px;display:block;touch-action:manipulation}
+.fs-anim .anim-canvas{height:100%}
+
+/* ---------- 动画控制条 ---------- */
+.anim-hud{
+  display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+  padding:10px 12px;
+  border-top:1px solid var(--line-soft);
+}
+.chip{
+  border:1px solid var(--line);
+  background:var(--card);
+  color:var(--accent);
+  padding:5px 13px;
+  border-radius:8px;
+  font-size:.78rem;
+  font-family:inherit;
+  cursor:pointer;
+  transition:background .15s,border-color .15s,color .15s;
+  white-space:nowrap;
+}
+.chip:hover{border-color:var(--accent);background:var(--accent-softer)}
+.chip:active{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.chip.icon{padding:5px 12px;font-weight:600}
+
+/* ---------- 进度条 ---------- */
+.anim-progress{
+  height:12px;position:relative;cursor:pointer;
+  background:var(--accent-softer);
+  border-top:1px solid var(--line-soft);
+}
+.anim-progress-fill{
+  position:absolute;left:0;top:0;bottom:0;width:0;
+  background:var(--accent);opacity:.72;
+  transition:opacity .15s;
+}
+.anim-progress:hover .anim-progress-fill{opacity:1}
+
+/* ---------- 实验控制台 ---------- */
+.lab-console{
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--accent-softer);
+  padding:12px 14px;
+  margin-bottom:22px;
+}
+.lab-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.lab-row + .lab-row{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line)}
+.lab-label{font-size:.76rem;color:var(--muted);flex-shrink:0;min-width:64px}
+.lab-status{
+  font-size:.76rem;color:var(--muted);
+  margin-top:9px;padding-top:9px;
+  border-top:1px dashed var(--line);
+}
+.lab-status b{color:var(--accent);font-weight:600}
+
+/* ---------- 全屏观看 ---------- */
+.fs-mask{position:fixed;inset:0;background:var(--bg);z-index:2000;display:none}
+.fs-mask.open{display:block}
+.fs-stage{position:absolute;inset:0}
+.fs-anim{position:absolute;inset:0;overflow:hidden;background:var(--card)}
+.fs-anim .anim-canvas{width:100%;height:100%}
+.fs-topbar{
+  position:absolute;top:0;left:0;right:0;z-index:5;
+  display:flex;align-items:center;gap:8px;
+  padding:calc(6px + env(safe-area-inset-top)) 10px 6px;
+  background:var(--card);opacity:.94;
+  border-bottom:1px solid var(--line);
+}
+.fs-title{
+  flex:1;min-width:0;font-size:.84rem;font-weight:600;color:var(--accent);
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  font-family:"Cambria Math","Times New Roman",serif;
+}
+.fs-anim .anim-hud{
+  position:absolute;left:50%;transform:translateX(-50%);z-index:4;
+  bottom:calc(18px + env(safe-area-inset-bottom));
+  display:flex;flex-wrap:wrap;justify-content:center;gap:6px;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:6px 8px;
+}
+.fs-anim .anim-progress{position:absolute;left:0;right:0;bottom:0;z-index:4}
+/* 横屏：控制条移到画布右侧空白，避免被浏览器底栏遮挡 */
+@media (orientation:landscape) and (max-height:600px){
+  .fs-anim .anim-hud{
+    left:auto;right:calc(8px + env(safe-area-inset-right));
+    bottom:auto;top:50%;transform:translateY(-50%);
+    flex-direction:column;gap:5px;
+  }
+  .fs-anim .anim-progress{left:auto;right:calc(6px + env(safe-area-inset-right));bottom:8px;width:110px;border-radius:6px}
+}
+/* 实验操作抽屉（浮在画布上） */
+.fs-lab{
+  position:absolute;left:0;right:0;bottom:0;z-index:6;
+  max-height:46%;overflow:auto;display:none;
+  background:var(--card);border-top:1px solid var(--line);
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+}
+.fs-lab.open{display:block}
+.fs-lab .lab-console{margin-bottom:0}
+
+.detail-section{margin-bottom:18px}
+.detail-section h3{
+  margin:0 0 8px;
+  font-size:.84rem;font-weight:600;
+  color:var(--accent);
+  display:flex;align-items:center;gap:7px;
+}
+.detail-section h3::before{
+  content:'';
+  width:3px;height:13px;
+  background:var(--accent);
+  border-radius:2px;
+}
+.detail-section p{margin:0;font-size:.88rem;color:var(--ink);line-height:1.75}
+.detail-section ul{margin:0;padding-left:20px;font-size:.86rem;color:var(--ink);line-height:1.85}
+
+/* ---------- 导出工具行 ---------- */
+.card-tools{
+  display:flex;flex-wrap:wrap;align-items:center;gap:8px;
+  margin-bottom:16px;
+}
+.card-tools .hint{font-size:.78rem;color:var(--muted)}
+.detail-tools{
+  display:flex;flex-wrap:wrap;align-items:center;gap:8px;
+  margin:-6px 0 16px;
+}
+.tools-hint{font-size:.76rem;color:var(--muted)}
+
+/* ---------- 页脚 ---------- */
+.footer{text-align:center;margin-top:44px;font-size:.78rem;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">3</div>
+      <div class="brand-text">
+        <h1>物质的性质与转化</h1>
+        <p>鲁科版 · 化学必修第一册 · 第三章</p>
+      </div>
+    </div>
+    <div class="topbar-tools">
+      <select class="theme-select" id="themeSelect" aria-label="主题">
+        <option value="blue">浅蓝</option>
+        <option value="orange">橙色</option>
+        <option value="green">绿色</option>
+        <option value="purple">紫色</option>
+        <option value="pink">粉色</option>
+        <option value="yellow">黄色</option>
+        <option value="red">红色</option>
+        <option value="cyan">青色</option>
+        <option value="black">黑色</option>
+      </select>
+      <button class="btn" id="btnDark">暗色</button>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-view="list">反应清单</button>
+    <button class="tab" data-view="card">复习卡片</button>
+  </nav>
+
+  <main>
+    <section id="view-list" class="view active"></section>
+    <section id="view-card" class="view"></section>
+  </main>
+
+  <section class="quiz-box">
+    <div class="quiz-head">
+      <h2>随机练习</h2>
+      <button class="btn small" id="btnQuiz">换一组</button>
+    </div>
+    <div class="quiz-hint">根据方程式选择对应的实验现象，点击选项即时判断。</div>
+    <div id="quizList"></div>
+  </section>
+
+  <div class="footer">内容依据鲁科版必修第一册第三章整理 · 含课本基础反应与进阶拓展<br>Powered by DeepSeek（大肥鱼）</div>
+</div>
+
+<!-- 详析模态框（竖屏用） -->
+<div class="modal-mask" id="detailMask">
+  <div class="modal">
+    <div class="modal-head">
+      <span class="modal-tag" id="detailTag"></span>
+      <button class="modal-close" id="detailClose" aria-label="关闭">×</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- 全屏观看 -->
+<div class="fs-mask" id="fsMask"><div id="fsBody"></div></div>
+
+<script>
+/* ======================== 数据 ======================== */
+const DATA = [
+{
+  id:'fe', title:'铁及其化合物', subtitle:'第一节 · 铁的多样性',
+  items:[
+    {
+      id:'fe-1',
+      eq:'3Fe + 4H₂O(g) —高温→ Fe₃O₄ + 4H₂',
+      phen:'铁与水蒸气在高温下反应，生成黑色固体 Fe₃O₄ 和可燃性气体 H₂',
+      adv:false,
+      principle:'高温条件下，铁被水蒸气氧化为 +2/+3 混合价态的四氧化三铁，水中的氢被还原为氢气。该反应说明铁在高温下能与水反应，而常温下铁与水不反应。',
+      notes:'产物是 Fe₃O₄ 而不是 Fe₂O₃；实验时先通入水蒸气排尽装置内空气，再加热铁粉；生成的 H₂ 需验纯后再点燃。',
+      tips:['铁与水蒸气反应不能生成 Fe(OH)₃','常温下铁与水不反应','Fe₃O₄ 可看作 FeO·Fe₂O₃'],
+      anim:{ level:0.55, liquidFrom:'#dbe8f5', liquidTo:'#c5d8ea',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:9},
+        gas:{color:'#bfd9f0', start:0.2, alpha:0.5, mode:'grow'},
+        label:'铁与水蒸气高温反应，生成 H₂' }
+    },
+    {
+      id:'fe-2',
+      eq:'2Fe + 3Cl₂ —点燃→ 2FeCl₃',
+      phen:'铁丝在氯气中燃烧，产生棕褐色的烟（FeCl₃ 固体小颗粒）',
+      adv:false,
+      principle:'氯气具有强氧化性，能将铁直接氧化到 +3 价。即使铁过量，产物也是 FeCl₃，这与铁与盐酸反应生成 FeCl₂ 不同。',
+      notes:'集气瓶底需放少量水或 NaOH 溶液吸收多余 Cl₂；燃烧时产生棕褐色烟，不是火焰。',
+      tips:['铁与 Cl₂ 反应不论用量都生成 FeCl₃','铁与盐酸反应生成 FeCl₂','烟是固体小颗粒，雾是液体小液滴'],
+      anim:{ level:0.35, liquidFrom:'#e0ecf7', liquidTo:'#e0ecf7',
+        flame:{color:'#e2a13a', h:56}, smoke:'#7a4a12',
+        label:'铁丝在氯气中燃烧，产生棕褐色烟' }
+    },
+    {
+      id:'fe-3',
+      eq:'Fe + 2Fe³⁺ → 3Fe²⁺',
+      phen:'铁粉加入 FeCl₃ 溶液，棕黄色逐渐变为浅绿色',
+      adv:false,
+      principle:'铁具有还原性，Fe³⁺ 具有氧化性，两者发生归中反应，生成 +2 价铁。该反应说明 Fe³⁺ 的氧化性强于 Fe²⁺。',
+      notes:'铁粉过量时最终溶液为浅绿色；该反应可用于除去 FeCl₂ 溶液中的 FeCl₃ 杂质。',
+      tips:['除去 FeCl₂ 中的 FeCl₃：加过量铁粉后过滤','离子方程式注意电荷守恒','归中反应不交叉'],
+      anim:{ level:0.6, liquidFrom:'#d8a63a', liquidTo:'#8fc79a',
+        label:'棕黄色溶液逐渐变为浅绿色' }
+    },
+    {
+      id:'fe-4',
+      eq:'Fe²⁺ + 2OH⁻ → Fe(OH)₂↓（白色）',
+      phen:'生成白色絮状沉淀，迅速变为灰绿色，最终变为红褐色',
+      adv:false,
+      principle:'亚铁离子与碱反应生成氢氧化亚铁白色沉淀。Fe(OH)₂ 极易被空气中的氧气氧化，因此颜色会迅速变化。',
+      notes:'制备 Fe(OH)₂ 时需隔绝空气：用长滴管伸入液面下滴加 NaOH 溶液，液面覆盖苯或煤油；或先通入 H₂ 排尽空气。',
+      tips:['白色→灰绿色→红褐色的颜色演变是经典考点','Fe(OH)₂ 在空气中不能稳定存在','制备时用新制 FeSO₄ 溶液'],
+      anim:{ level:0.62, liquidFrom:'#cfe1f0', liquidTo:'#cfe1f0',
+        precipitate:{stages:[
+          {t:0, color:'#ffffff', amount:0},
+          {t:0.12, color:'#ffffff', amount:0.42},
+          {t:0.5, color:'#8fa69a', amount:0.45},
+          {t:0.85, color:'#8b3a10', amount:0.48}
+        ]},
+        label:'白色沉淀迅速变为灰绿色，最终变为红褐色' }
+    },
+    {
+      id:'fe-5',
+      eq:'4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃',
+      phen:'白色沉淀在空气中逐渐变为灰绿色，最终变为红褐色',
+      adv:false,
+      principle:'Fe(OH)₂ 被空气中的氧气氧化，铁元素由 +2 价升高到 +3 价，氧气被还原。这是 Fe(OH)₂ 在空气中颜色变化的本质原因。',
+      notes:'该反应说明 Fe(OH)₂ 具有还原性；配平时注意 Fe 和 O 的守恒。',
+      tips:['现象描述要完整：白色→灰绿色→红褐色','氧化剂是 O₂，还原剂是 Fe(OH)₂','Fe(OH)₃ 为红褐色固体，难溶于水'],
+      anim:{ level:0.62, liquidFrom:'#cfe1f0', liquidTo:'#cfe1f0',
+        precipitate:{stages:[
+          {t:0, color:'#ffffff', amount:0.42},
+          {t:0.35, color:'#8fa69a', amount:0.45},
+          {t:0.75, color:'#8b3a10', amount:0.48}
+        ]},
+        label:'Fe(OH)₂ 被氧气氧化为 Fe(OH)₃' }
+    },
+    {
+      id:'fe-6',
+      eq:'2Fe²⁺ + Cl₂ → 2Fe³⁺ + 2Cl⁻',
+      phen:'浅绿色 Fe²⁺ 溶液通入氯气后变为棕黄色（Fe³⁺）',
+      adv:true,
+      principle:'氯气将 Fe²⁺ 氧化为 Fe³⁺，自身被还原为 Cl⁻。该反应说明 Cl₂ 的氧化性强于 Fe³⁺。',
+      notes:'检验 Fe²⁺ 时不能直接用 KSCN（无现象），需先加氧化剂（如氯水）再滴 KSCN，溶液变血红说明原溶液含 Fe²⁺。',
+      tips:['不能用酸性 KMnO₄ 检验 Fe²⁺（Cl⁻ 干扰）','Cl₂ 过量时 Fe²⁺ 全部被氧化','离子方程式注意电子守恒'],
+      anim:{ level:0.6, liquidFrom:'#8fc79a', liquidTo:'#d8a63a',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:5},
+        label:'浅绿色溶液变为棕黄色' }
+    },
+    {
+      id:'fe-7',
+      eq:'Fe³⁺ + 3SCN⁻ ⇌ Fe(SCN)₃（血红色）',
+      phen:'滴加 KSCN 溶液后立即呈血红色',
+      adv:false,
+      principle:'Fe³⁺ 与 SCN⁻ 发生络合反应，生成血红色的络合物。这是 Fe³⁺ 的特征检验方法，灵敏度高。',
+      notes:'该反应不是沉淀反应，溶液保持澄清；Fe²⁺ 遇 KSCN 不变色，可用于区分 Fe²⁺ 和 Fe³⁺。',
+      tips:['检验 Fe³⁺ 用 KSCN，现象为血红色','Fe²⁺ 遇 KSCN 无现象','络合反应是可逆的'],
+      anim:{ level:0.62, liquidFrom:'#efe6c9', liquidTo:'#b81d1d',
+        label:'滴加 KSCN 后立即呈血红色' }
+    },
+    {
+      id:'fe-8',
+      eq:'3Fe + 2O₂ —点燃→ Fe₃O₄',
+      phen:'铁在氧气中剧烈燃烧，火星四射，生成黑色固体',
+      adv:false,
+      principle:'铁在纯氧中燃烧被氧化为四氧化三铁，铁元素显 +2/+3 混合价态。',
+      notes:'集气瓶底需放少量水或细沙，防止高温熔融物溅落炸裂瓶底；燃烧时火星四射是特征现象。',
+      tips:['铁在空气中不能燃烧，在纯氧中才能燃烧','产物是 Fe₃O₄ 而非 Fe₂O₃','与铁生锈（缓慢氧化）不同'],
+      anim:{ level:0.5, liquidFrom:'#e0ecf7', liquidTo:'#e0ecf7',
+        flame:{color:'#f0b23a', h:60},
+        precipitate:{stages:[
+          {t:0, color:'#1c2530', amount:0},
+          {t:0.4, color:'#1c2530', amount:0.22}
+        ]},
+        label:'铁在氧气中剧烈燃烧，火星四射' }
+    }
+  ]
+},
+{
+  id:'s', title:'硫及其化合物', subtitle:'第二节 · 硫的转化',
+  items:[
+    {
+      id:'s-1',
+      eq:'S + O₂ —点燃→ SO₂',
+      phen:'硫在氧气中燃烧，发出明亮的蓝紫色火焰，生成有刺激性气味的气体',
+      adv:false,
+      principle:'硫在氧气中燃烧被氧化为 +4 价的二氧化硫。硫在空气中燃烧火焰为淡蓝色，在纯氧中为明亮的蓝紫色。',
+      notes:'SO₂ 有刺激性气味，有毒，实验需在通风橱中进行；硫燃烧只能生成 SO₂，不能直接生成 SO₃。',
+      tips:['空气中淡蓝色火焰，纯氧中蓝紫色火焰','SO₂ 是酸性氧化物','硫燃烧不能直接生成 SO₃'],
+      anim:{ level:0.35, liquidFrom:'#e0ecf7', liquidTo:'#e0ecf7',
+        flame:{color:'#8b5cf6', h:60},
+        gas:{color:'#f0e6a8', start:0.25, alpha:0.55, mode:'grow'},
+        label:'硫在氧气中燃烧，发出明亮蓝紫色火焰' }
+    },
+    {
+      id:'s-2',
+      eq:'Fe + S —△→ FeS',
+      phen:'硫粉与铁粉混合加热，剧烈反应，生成黑色固体 FeS',
+      adv:false,
+      principle:'硫的氧化性较弱，只能将铁氧化到 +2 价，生成硫化亚铁。这与氯气将铁氧化到 +3 价形成对比。',
+      notes:'需加热引发反应，反应放热；混合物加热后可能剧烈反应，注意安全。',
+      tips:['硫的氧化性弱于氯气','Fe 与 S 生成 FeS（+2 价），Fe 与 Cl₂ 生成 FeCl₃（+3 价）','FeS 难溶于水，溶于酸'],
+      anim:{ level:0.38, liquidFrom:'#e0ecf7', liquidTo:'#e0ecf7',
+        flame:{color:'#e2a13a', h:42},
+        precipitate:{stages:[
+          {t:0, color:'#1c2530', amount:0},
+          {t:0.4, color:'#1c2530', amount:0.34}
+        ]},
+        label:'硫粉与铁粉混合加热，生成黑色 FeS' }
+    },
+    {
+      id:'s-3',
+      eq:'2SO₂ + O₂ ⇌ 2SO₃（催化剂、加热）',
+      phen:'SO₂ 催化氧化，工业制硫酸的关键步骤，可逆反应',
+      adv:false,
+      principle:'SO₂ 在催化剂（V₂O₅）和加热条件下被氧气氧化为 SO₃。该反应是可逆反应，不能进行到底。',
+      notes:'工业上需控制温度、压强和催化剂以提高转化率；SO₃ 遇水生成硫酸，但工业上用 98.3% 浓硫酸吸收 SO₃ 以防止酸雾。',
+      tips:['可逆反应不能进行到底','催化剂不改变平衡转化率','工业制硫酸三步：造气、催化氧化、吸收'],
+      anim:{ level:0.5, liquidFrom:'#e0ecf7', liquidTo:'#e0ecf7',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:5},
+        gas:{color:'#cfe0ef', start:0.1, alpha:0.45, mode:'grow'},
+        label:'SO₂ 催化氧化，可逆反应' }
+    },
+    {
+      id:'s-4',
+      eq:'SO₂ + H₂O ⇌ H₂SO₃',
+      phen:'SO₂ 溶于水生成亚硫酸，溶液显酸性，可使紫色石蕊变红但不褪色',
+      adv:false,
+      principle:'SO₂ 是酸性氧化物，溶于水生成弱酸亚硫酸。亚硫酸不稳定，易分解为 SO₂ 和水。',
+      notes:'SO₂ 使石蕊变红但不褪色，这与 SO₂ 的漂白性不同（漂白性对石蕊不明显）。',
+      tips:['SO₂ 使石蕊变红但不褪色','SO₂ 的漂白性具有可逆性（加热恢复红色）','亚硫酸是弱酸，不是强酸'],
+      anim:{ level:0.58, liquidFrom:'#dbe8f5', liquidTo:'#bdd7ee',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:5},
+        gas:{color:'#f0e6a8', start:0.05, alpha:0.45, mode:'fade'},
+        label:'SO₂ 溶于水，溶液显酸性' }
+    },
+    {
+      id:'s-5',
+      eq:'SO₂ + 2H₂S → 3S↓ + 2H₂O',
+      phen:'SO₂ 通入 H₂S 溶液，析出淡黄色硫沉淀',
+      adv:true,
+      principle:'归中反应。SO₂ 中 +4 价硫与 H₂S 中 -2 价硫归中为 0 价硫。SO₂ 在此反应中表现氧化性。',
+      notes:'析出淡黄色硫沉淀；该反应说明 SO₂ 既有氧化性又有还原性（此反应中为氧化性）。',
+      tips:['归中反应：+4 价与 -2 价归中为 0 价','不能用浓硫酸干燥 H₂S（会反应）','SO₂ 的氧化性较弱'],
+      anim:{ level:0.62, liquidFrom:'#cfe1f0', liquidTo:'#cfe1f0',
+        precipitate:{stages:[
+          {t:0, color:'#f2d43e', amount:0},
+          {t:0.5, color:'#f2d43e', amount:0.44}
+        ]},
+        label:'析出淡黄色硫沉淀' }
+    },
+    {
+      id:'s-6',
+      eq:'SO₂ + Cl₂ + 2H₂O → H₂SO₄ + 2HCl',
+      phen:'SO₂ 使氯水褪色，SO₂ 被 Cl₂ 氧化为硫酸根',
+      adv:true,
+      principle:'SO₂ 被 Cl₂ 氧化为 +6 价的硫酸，SO₂ 表现还原性，Cl₂ 表现氧化性。',
+      notes:'该反应证明 SO₂ 具有还原性；SO₂ 使溴水、酸性 KMnO₄ 褪色也是还原性表现。',
+      tips:['SO₂ 使氯水褪色是还原性，不是漂白性','SO₂ 使品红褪色是漂白性（可逆）','注意区分漂白性与还原性'],
+      anim:{ level:0.6, liquidFrom:'#c9d9a0', liquidTo:'#dceaf6',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:5},
+        label:'氯水褪色，SO₂ 表现还原性' }
+    },
+    {
+      id:'s-7',
+      eq:'Cu + 2H₂SO₄(浓) —△→ CuSO₄ + SO₂↑ + 2H₂O',
+      phen:'铜片在浓硫酸中加热，铜逐渐溶解，溶液变蓝，产生有刺激性气味的气体',
+      adv:false,
+      principle:'浓硫酸具有强氧化性，将铜氧化为 Cu²⁺，自身被还原为 SO₂。该反应需要加热。',
+      notes:'随反应进行，硫酸浓度降低，稀硫酸不与铜反应，因此反应会停止；不能认为铜能完全溶解于浓硫酸。',
+      tips:['浓硫酸表现强氧化性和酸性','稀硫酸不与铜反应','随反应进行硫酸变稀，反应停止'],
+      anim:{ level:0.55, liquidFrom:'#dbe8f5', liquidTo:'#2f7ac4',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:8},
+        gas:{color:'#f0e6a8', start:0.2, alpha:0.5, mode:'grow'},
+        label:'铜逐渐溶解，溶液变蓝，产生刺激性气体' }
+    },
+    {
+      id:'s-8',
+      eq:'C + 2H₂SO₄(浓) —△→ CO₂↑ + 2SO₂↑ + 2H₂O',
+      phen:'木炭与浓硫酸共热，产生两种气体，浓硫酸表现强氧化性',
+      adv:false,
+      principle:'浓硫酸将碳氧化为 CO₂，自身被还原为 SO₂。浓硫酸在此反应中既表现强氧化性，又表现酸性（生成盐）。',
+      notes:'产物气体为 CO₂ 和 SO₂ 的混合物，需分别检验；浓硫酸的强氧化性体现在与碳、硫、铜等反应中。',
+      tips:['浓硫酸的强氧化性：与 C、S、Cu 等反应','浓硫酸不能氧化 CO₂','SO₂ 需用 NaOH 溶液吸收'],
+      anim:{ level:0.5, liquidFrom:'#e0ecf7', liquidTo:'#e0ecf7',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:8},
+        gas:{color:'#f0e6a8', start:0.15, alpha:0.55, mode:'grow'},
+        label:'浓硫酸氧化木炭，产生混合气体' }
+    },
+    {
+      id:'s-9',
+      eq:'SO₂ + 2NaOH → Na₂SO₃ + H₂O',
+      phen:'SO₂ 被 NaOH 溶液吸收，实验室处理尾气 SO₂ 的常用方法',
+      adv:false,
+      principle:'SO₂ 是酸性氧化物，与碱反应生成盐和水。NaOH 过量时生成 Na₂SO₃。',
+      notes:'若 SO₂ 过量，则生成 NaHSO₃：SO₂ + NaOH → NaHSO₃；实验室处理 SO₂ 尾气用 NaOH 溶液而非澄清石灰水。',
+      tips:['SO₂ 尾气用 NaOH 溶液吸收','过量 SO₂ 生成酸式盐','产物随物质的量之比变化'],
+      anim:{ level:0.6, liquidFrom:'#dbe8f5', liquidTo:'#c8dcf0',
+        gas:{color:'#f0e6a8', start:0.05, alpha:0.45, mode:'fade'},
+        label:'SO₂ 被碱液吸收，用于尾气处理' }
+    }
+  ]
+},
+{
+  id:'n', title:'氮及其化合物', subtitle:'第三节 · 氮的循环',
+  items:[
+    {
+      id:'n-1',
+      eq:'N₂ + O₂ —放电→ 2NO',
+      phen:'氮气与氧气在放电条件下反应，NO 为无色气体，遇空气立即变红棕色',
+      adv:false,
+      principle:'氮气在高温或放电条件下被氧气氧化为一氧化氮。该反应是自然界中氮的固定方式之一。',
+      notes:'氮气分子中氮氮三键很稳定，常温下不与其他物质反应；放电条件需要较高能量。',
+      tips:['氮气稳定，常温不反应','放电或高温条件下才反应','NO 无色，遇空气变红棕色'],
+      anim:{ level:0.5, liquidFrom:'#e0ecf7', liquidTo:'#e0ecf7',
+        gas:{color:'#cfe0ef', start:0.2, alpha:0.4, mode:'grow'},
+        label:'放电条件下氮气与氧气反应' }
+    },
+    {
+      id:'n-2',
+      eq:'2NO + O₂ → 2NO₂',
+      phen:'无色 NO 遇氧气迅速变为红棕色 NO₂',
+      adv:false,
+      principle:'NO 具有还原性，易被氧气氧化为 NO₂。该反应说明 NO 不能与氧气共存。',
+      notes:'NO 不能用排空气法收集（会与 O₂ 反应），只能用排水法收集。',
+      tips:['NO 无色，NO₂ 红棕色','NO 只能用排水法收集','NO₂ 有毒，需尾气处理'],
+      anim:{ level:0.5, liquidFrom:'#e0ecf7', liquidTo:'#e0ecf7',
+        gas:{color:'#b45309', start:0.1, alpha:0.6, mode:'grow'},
+        label:'无色 NO 遇氧气变为红棕色 NO₂' }
+    },
+    {
+      id:'n-3',
+      eq:'3NO₂ + H₂O → 2HNO₃ + NO',
+      phen:'红棕色 NO₂ 溶于水，气体颜色变浅，水溶液显酸性，剩余无色 NO',
+      adv:false,
+      principle:'NO₂ 与水反应发生歧化：部分 NO₂ 被氧化为 HNO₃（+5 价），部分被还原为 NO（+2 价）。',
+      notes:'该反应是工业制硝酸的基础；尾气中的 NO 需进一步处理。',
+      tips:['NO₂ 既是氧化剂又是还原剂','溶液显酸性','工业制硝酸的原理'],
+      anim:{ level:0.58, liquidFrom:'#dbe8f5', liquidTo:'#bdd7ee',
+        gas:{color:'#b45309', start:0, alpha:0.55, mode:'fade'},
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:5},
+        label:'红棕色气体溶于水，颜色变浅' }
+    },
+    {
+      id:'n-4',
+      eq:'4NO₂ + O₂ + 2H₂O → 4HNO₃',
+      phen:'NO₂ 与 O₂ 按 4:1 混合通入水中，可被水完全吸收生成硝酸',
+      adv:true,
+      principle:'NO₂、O₂ 和水按 4:1:2 的物质的量之比恰好完全反应生成硝酸。这是计算题中常见的比例关系。',
+      notes:'若 NO₂ 与 O₂ 的比例不是 4:1，则会有剩余气体；计算时按比例判断剩余成分。',
+      tips:['4NO₂ + O₂ + 2H₂O → 4HNO₃','比例 4:1 完全吸收','计算题常考'],
+      anim:{ level:0.58, liquidFrom:'#dbe8f5', liquidTo:'#bdd7ee',
+        gas:{color:'#b45309', start:0, alpha:0.5, mode:'fade'},
+        label:'NO₂ 与 O₂ 按 4:1 混合，被水完全吸收' }
+    },
+    {
+      id:'n-5',
+      eq:'4NO + 3O₂ + 2H₂O → 4HNO₃',
+      phen:'NO 与 O₂ 按 4:3 混合通入水中，完全转化为硝酸',
+      adv:true,
+      principle:'NO 先被 O₂ 氧化为 NO₂，NO₂ 再与水反应生成 HNO₃，总反应为 4NO + 3O₂ + 2H₂O → 4HNO₃。',
+      notes:'与 4NO₂ + O₂ + 2H₂O → 4HNO₃ 对比记忆；计算时注意比例关系。',
+      tips:['4NO + 3O₂ + 2H₂O → 4HNO₃','比例 4:3 完全吸收','与 NO₂ 的 4:1 对比'],
+      anim:{ level:0.58, liquidFrom:'#dbe8f5', liquidTo:'#bdd7ee',
+        gas:{color:'#cfe0ef', start:0, alpha:0.45, mode:'fade'},
+        label:'NO 与 O₂ 按 4:3 混合，被水完全吸收' }
+    },
+    {
+      id:'n-6',
+      eq:'NH₃ + H₂O ⇌ NH₃·H₂O ⇌ NH₄⁺ + OH⁻',
+      phen:'氨气极易溶于水（喷泉实验），氨水显弱碱性，使酚酞变红',
+      adv:false,
+      principle:'氨气极易溶于水（1 体积水约溶解 700 体积氨气），与水反应生成一水合氨，一水合氨部分电离出 NH₄⁺ 和 OH⁻。',
+      notes:'喷泉实验成功的关键：装置气密性好、烧瓶干燥、氨气充满；氨水中的分子有 NH₃、H₂O、NH₃·H₂O，离子有 NH₄⁺、OH⁻、H⁺。',
+      tips:['氨气极易溶于水，可做喷泉实验','氨水显弱碱性','氨水中的微粒种类是考点'],
+      anim:{ level:0.6, liquidFrom:'#dbe8f5', liquidTo:'#c7d9f0',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:9},
+        gas:{color:'#cfe0ef', start:0.05, alpha:0.45, mode:'fade'},
+        label:'氨气极易溶于水，形成喷泉' }
+    },
+    {
+      id:'n-7',
+      eq:'NH₄⁺ + OH⁻ —△→ NH₃↑ + H₂O',
+      phen:'铵盐与强碱共热，产生有刺激性气味的气体，使湿润红色石蕊试纸变蓝',
+      adv:false,
+      principle:'铵盐与强碱在加热条件下反应生成氨气。这是检验铵根离子的常用方法。',
+      notes:'必须加热，否则现象不明显；氨气使湿润红色石蕊试纸变蓝（碱性气体）。',
+      tips:['检验 NH₄⁺ 的方法','湿润红色石蕊试纸变蓝','必须加热'],
+      anim:{ level:0.55, liquidFrom:'#dbe8f5', liquidTo:'#dbe8f5',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:8},
+        gas:{color:'#c7d9f0', start:0.15, alpha:0.45, mode:'grow'},
+        label:'铵盐与强碱共热，产生刺激性气体' }
+    },
+    {
+      id:'n-8',
+      eq:'Cu + 4HNO₃(浓) → Cu(NO₃)₂ + 2NO₂↑ + 2H₂O',
+      phen:'铜与浓硝酸剧烈反应，溶液变蓝绿色，产生大量红棕色气体',
+      adv:false,
+      principle:'浓硝酸具有强氧化性，将铜氧化为 Cu²⁺，自身被还原为 NO₂。',
+      notes:'浓硝酸与铜反应不需要加热；反应剧烈，需在通风橱中进行。',
+      tips:['浓硝酸被还原为 NO₂（红棕色）','稀硝酸被还原为 NO（无色）','浓硝酸与铜反应不需加热'],
+      anim:{ level:0.55, liquidFrom:'#dbe8f5', liquidTo:'#2f8fb0',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:8},
+        gas:{color:'#b45309', start:0.1, alpha:0.6, mode:'grow'},
+        label:'铜与浓硝酸反应，溶液变蓝绿色，产生红棕色气体' }
+    },
+    {
+      id:'n-9',
+      eq:'3Cu + 8HNO₃(稀) → 3Cu(NO₃)₂ + 2NO↑ + 4H₂O',
+      phen:'铜与稀硝酸反应，溶液变蓝，产生无色气体，遇空气变红棕色',
+      adv:false,
+      principle:'稀硝酸也具有强氧化性，将铜氧化为 Cu²⁺，自身被还原为 NO。',
+      notes:'注意系数 3、8、3、2、4；生成的无色 NO 遇空气变红棕色是特征现象。',
+      tips:['稀硝酸被还原为 NO','注意配平系数','NO 遇空气变红棕色'],
+      anim:{ level:0.55, liquidFrom:'#dbe8f5', liquidTo:'#2f7ac4',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:7},
+        gas:{color:'#cfe0ef', start:0.1, alpha:0.45, mode:'grow'},
+        label:'铜与稀硝酸反应，溶液变蓝，产生无色气体' }
+    },
+    {
+      id:'n-10',
+      eq:'C + 4HNO₃(浓) —△→ CO₂↑ + 4NO₂↑ + 2H₂O',
+      phen:'木炭与浓硝酸共热，产生红棕色 NO₂ 和 CO₂ 的混合气体',
+      adv:false,
+      principle:'浓硝酸具有强氧化性，将碳氧化为 CO₂，自身被还原为 NO₂。',
+      notes:'需加热；产物气体为混合气体，需分别检验。',
+      tips:['浓硝酸表现强氧化性','C 被氧化为 CO₂','产物为混合气体'],
+      anim:{ level:0.5, liquidFrom:'#e0ecf7', liquidTo:'#e0ecf7',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:7},
+        gas:{color:'#b45309', start:0.15, alpha:0.55, mode:'grow'},
+        label:'木炭与浓硝酸共热，产生红棕色混合气体' }
+    },
+    {
+      id:'n-11',
+      eq:'4HNO₃ —光照或△→ 4NO₂↑ + O₂↑ + 2H₂O',
+      phen:'浓硝酸见光或受热分解，久置浓硝酸因溶有 NO₂ 而显黄色',
+      adv:false,
+      principle:'硝酸不稳定，见光或受热分解生成 NO₂、O₂ 和水。NO₂ 溶于硝酸使溶液显黄色。',
+      notes:'硝酸需保存在棕色瓶中，置于阴凉处；浓硝酸久置变黄是物理溶解 NO₂ 的结果。',
+      tips:['硝酸见光分解','棕色瓶保存','久置浓硝酸变黄'],
+      anim:{ level:0.55, liquidFrom:'#eef0f5', liquidTo:'#e6c84a',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:6},
+        gas:{color:'#b45309', start:0.1, alpha:0.55, mode:'grow'},
+        label:'浓硝酸见光或受热分解，溶液变黄' }
+    }
+  ]
+},
+{
+  id:'c', title:'碳及其化合物', subtitle:'第一节 · 碳的多样性',
+  items:[
+    {
+      id:'c-1',
+      eq:'2NaHCO₃ —△→ Na₂CO₃ + H₂O + CO₂↑',
+      phen:'碳酸氢钠受热分解，产生使澄清石灰水变浑浊的气体，热稳定性弱于 Na₂CO₃',
+      adv:false,
+      principle:'碳酸氢钠受热分解生成碳酸钠、水和二氧化碳。该反应说明 NaHCO₃ 的热稳定性比 Na₂CO₃ 差。',
+      notes:'该反应可用于鉴别 NaHCO₃ 和 Na₂CO₃；NaHCO₃ 固体受热分解，Na₂CO₃ 固体受热不分解。',
+      tips:['热稳定性：NaHCO₃ < Na₂CO₃','可用于鉴别两者','产生 CO₂ 使石灰水变浑浊'],
+      anim:{ level:0.55, liquidFrom:'#dbe8f5', liquidTo:'#c8dcf0',
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:7},
+        gas:{color:'#cfe0ef', start:0.2, alpha:0.4, mode:'grow'},
+        label:'碳酸氢钠受热分解，产生气体' }
+    },
+    {
+      id:'c-2',
+      eq:'Na₂CO₃ + CO₂ + H₂O → 2NaHCO₃',
+      phen:'向 Na₂CO₃ 溶液中通入过量 CO₂，有 NaHCO₃ 晶体析出（溶解度较小）',
+      adv:false,
+      principle:'碳酸钠溶液吸收二氧化碳生成碳酸氢钠。由于 NaHCO₃ 的溶解度比 Na₂CO₃ 小，因此会析出晶体。',
+      notes:'该反应是侯氏制碱法的原理之一；通入过量 CO₂ 才能生成 NaHCO₃。',
+      tips:['NaHCO₃ 溶解度小于 Na₂CO₃','侯氏制碱法原理','过量 CO₂ 生成酸式盐'],
+      anim:{ level:0.62, liquidFrom:'#dbe8f5', liquidTo:'#dbe8f5',
+        precipitate:{stages:[
+          {t:0, color:'#ffffff', amount:0},
+          {t:0.5, color:'#ffffff', amount:0.28}
+        ]},
+        label:'有 NaHCO₃ 晶体析出' }
+    },
+    {
+      id:'c-3',
+      eq:'NaHCO₃ + NaOH → Na₂CO₃ + H₂O',
+      phen:'NaHCO₃ 与 NaOH 溶液反应，实现 NaHCO₃ 向 Na₂CO₃ 的转化',
+      adv:false,
+      principle:'碳酸氢钠与氢氧化钠反应生成碳酸钠和水。该反应说明 NaHCO₃ 具有酸性（能与碱反应）。',
+      notes:'离子方程式：HCO₃⁻ + OH⁻ → CO₃²⁻ + H₂O；无明显现象，需借助其他方法判断反应发生。',
+      tips:['NaHCO₃ 既能与酸反应又能与碱反应','离子方程式注意电荷守恒','转化关系：NaHCO₃ → Na₂CO₃'],
+      anim:{ level:0.6, liquidFrom:'#dbe8f5', liquidTo:'#dbe8f5',
+        label:'无明显现象，溶液仍为无色' }
+    },
+    {
+      id:'c-4',
+      eq:'CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂',
+      phen:'过量 CO₂ 通入澄清石灰水，白色沉淀先出现后溶解',
+      adv:false,
+      principle:'碳酸钙在含二氧化碳的水中溶解生成碳酸氢钙。该反应是溶洞形成和硬水软化的基础。',
+      notes:'CO₂ 少量时生成 CaCO₃ 沉淀，CO₂ 过量时沉淀溶解；注意区分两种情况的产物。',
+      tips:['CO₂ 少量：生成 CaCO₃ 沉淀','CO₂ 过量：沉淀溶解生成 Ca(HCO₃)₂','溶洞形成原理'],
+      anim:{ level:0.62, liquidFrom:'#dbe8f5', liquidTo:'#dbe8f5',
+        precipitate:{stages:[
+          {t:0, color:'#ffffff', amount:0.5},
+          {t:0.3, color:'#ffffff', amount:0.3},
+          {t:0.7, color:'#ffffff', amount:0}
+        ]},
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:5},
+        gas:{color:'#cfe0ef', start:0.05, alpha:0.4, mode:'fade'},
+        label:'白色沉淀逐渐溶解' }
+    },
+    {
+      id:'c-5',
+      eq:'Ca(HCO₃)₂ —△→ CaCO₃↓ + CO₂↑ + H₂O',
+      phen:'碳酸氢钙受热分解，白色沉淀重新生成，是溶洞形成与硬水软化的基础',
+      adv:false,
+      principle:'碳酸氢钙受热分解生成碳酸钙沉淀、二氧化碳和水。该反应是暂时硬水软化的原理。',
+      notes:'与 CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂ 对比记忆；两者互为逆过程。',
+      tips:['暂时硬水加热软化','溶洞形成与钟乳石','与 c-4 互为逆过程'],
+      anim:{ level:0.62, liquidFrom:'#dbe8f5', liquidTo:'#dbe8f5',
+        precipitate:{stages:[
+          {t:0, color:'#ffffff', amount:0},
+          {t:0.5, color:'#ffffff', amount:0.4}
+        ]},
+        bubbles:{color:'#ffffff', stroke:'rgba(70,110,160,0.55)', rate:5},
+        gas:{color:'#cfe0ef', start:0.1, alpha:0.4, mode:'grow'},
+        label:'受热后重新生成白色沉淀' }
+    },
+    {
+      id:'c-6',
+      eq:'CO₂ + 2NaOH → Na₂CO₃ + H₂O（少量 CO₂）',
+      phen:'CO₂ 被 NaOH 溶液吸收，无明显现象，需借助压强变化或后续检验判断',
+      adv:false,
+      principle:'CO₂ 是酸性氧化物，与过量 NaOH 反应生成碳酸钠和水。',
+      notes:'产物取决于 CO₂ 与 NaOH 的物质的量之比；CO₂ 过量时生成 NaHCO₃。',
+      tips:['CO₂ 少量：生成 Na₂CO₃','CO₂ 过量：生成 NaHCO₃','尾气吸收用 NaOH 溶液'],
+      anim:{ level:0.6, liquidFrom:'#dbe8f5', liquidTo:'#c8dcf0',
+        gas:{color:'#cfe0ef', start:0.05, alpha:0.4, mode:'fade'},
+        label:'CO₂ 被碱液吸收' }
+    },
+    {
+      id:'c-7',
+      eq:'CO₂ + NaOH → NaHCO₃（过量 CO₂）',
+      phen:'过量 CO₂ 与 NaOH 反应生成 NaHCO₃，产物随 CO₂ 用量改变',
+      adv:true,
+      principle:'过量 CO₂ 与 NaOH 反应生成碳酸氢钠。该反应说明 CO₂ 的用量会影响产物。',
+      notes:'与 CO₂ + 2NaOH → Na₂CO₃ + H₂O 对比记忆；计算题常考。',
+      tips:['产物随 CO₂ 用量变化','过量 CO₂ 生成酸式盐','与 c-6 对比记忆'],
+      anim:{ level:0.6, liquidFrom:'#dbe8f5', liquidTo:'#c8dcf0',
+        gas:{color:'#cfe0ef', start:0.05, alpha:0.4, mode:'fade'},
+        label:'过量 CO₂ 与 NaOH 反应' }
+    }
+  ]
+}
+];
+
+const ALL_ITEMS = [];
+DATA.forEach(g => g.items.forEach(it => { it.group = g; ALL_ITEMS.push(it); }));
+
+/* ======================== 颜色工具 ======================== */
+function hexToRgb(hex){
+  hex = hex.replace('#','');
+  if(hex.length === 3) hex = hex.split('').map(c => c+c).join('');
+  return { r:parseInt(hex.substring(0,2),16), g:parseInt(hex.substring(2,4),16), b:parseInt(hex.substring(4,6),16) };
+}
+function mixHex(c1, c2, t){
+  t = Math.max(0, Math.min(1, t));
+  const a = hexToRgb(c1), b = hexToRgb(c2);
+  return `rgb(${Math.round(a.r+(b.r-a.r)*t)}, ${Math.round(a.g+(b.g-a.g)*t)}, ${Math.round(a.b+(b.b-a.b)*t)})`;
+}
+function shade(hex, percent){
+  const {r,g,b} = hexToRgb(hex);
+  const f = 1 + percent/100;
+  return `rgb(${Math.min(255,Math.round(r*f))}, ${Math.min(255,Math.round(g*f))}, ${Math.min(255,Math.round(b*f))})`;
+}
+function clamp(v, a, b){ return Math.max(a, Math.min(b, v)); }
+function easeInOut(x){ return x < 0.5 ? 2*x*x : 1 - Math.pow(-2*x+2, 2)/2; }
+
+/* ======================== 横屏检测 ======================== */
+function isLandscapeMode(){
+  return window.innerWidth > window.innerHeight && window.innerWidth >= 900;
+}
+
+/* ======================== 详析 HTML 生成 ======================== */
+function condInfo(item){
+  const m = item.eq.match(/高温|点燃|△|放电|加热|灼热/);
+  return { needsHeat: !!m, word: m ? (m[0] === '△' ? '加热' : m[0]) : '加热' };
+}
+
+function reagentsOf(item){
+  const left = item.eq.split('—')[0].split(/[→⇌]/)[0];
+  return left.split('+')
+    .map(s => s.trim())
+    .filter(Boolean)
+    .map(p => p
+      .replace(/^\d+(\.\d+)?/, '')
+      .replace(/[（(][^（()）]*[）)]/g, '')
+      .replace(/\s/g, '')
+      .trim())
+    .filter(Boolean);
+}
+
+function reagentColor(name){
+  const map = [
+    ['Cl₂','#b8c45a'],['O₂','#9ec8ea'],['H₂','#cfe0ef'],['S','#e8c84a'],
+    ['Fe','#7a5a3a'],['Cu','#c86a3a'],['C','#2e2e2e'],['N₂','#9ec8ea'],
+    ['NO₂','#b45309'],['NO','#cfe0ef'],['NH₃','#c7d9f0'],['SO₂','#f0e6a8'],
+    ['CO₂','#cfe0ef'],['CO','#cfe0ef'],['H₂S','#e8e4a0'],['CaCO₃','#ffffff'],
+    ['NaOH','#dbe8f5'],['KSCN','#e8e4d0'],['H₂O','#9ec8ea'],['H₂SO₄','#dbe8f5'],
+    ['Fe²⁺','#8fc79a'],['Fe³⁺','#d8a63a'],['OH⁻','#dbe8f5'],['NH₄⁺','#c7d9f0'],
+    ['FeCl₃','#d8a63a'],['Fe(OH)₂','#cfe1f0'],['Fe(OH)₃','#8b3a10'],
+    ['Fe₃O₄','#1c2530'],['FeS','#1c2530'],['CuSO₄','#2f7ac4'],['CaO','#f0f0f0']
+  ];
+  for(const [k, c] of map){
+    if(name.includes(k) || k.includes(name)) return c;
+  }
+  return '#8fa8c4';
+}
+
+function shortName(name){
+  return name.length > 8 ? name.slice(0, 6) + '…' : name;
+}
+
+function labConsoleHTML(item){
+  const reags = reagentsOf(item);
+  const cond = condInfo(item);
+  return `
+    <div class="lab-console">
+      <div class="lab-row">
+        <span class="lab-label">添加反应物</span>
+        ${reags.map(r => `<button class="chip" data-re="${r}" title="向烧杯中加入 ${r}">+ ${shortName(r)}</button>`).join('')}
+      </div>
+      <div class="lab-row">
+        <span class="lab-label">反应条件</span>
+        <button class="chip" data-cond="heat">${cond.needsHeat ? '开启' + cond.word : '加热加速'}</button>
+      </div>
+      <div class="lab-status">状态：<b>${cond.needsHeat ? '等待' + cond.word + '…' : '反应进行中'}</b></div>
+    </div>`;
+}
+
+function detailHTML(canvasId, item){
+  return `
+    <div class="pane-head"><span class="modal-tag">${item.group.title}</span></div>
+    <div class="detail-eq">${item.eq}</div>
+    <div class="detail-tools">
+      <button class="chip" data-act="gif">保存 GIF 动图</button>
+      <button class="chip" data-act="shot">保存动画截图 PNG</button>
+      <button class="chip" data-act="card">下载本反应卡片 PNG</button>
+    </div>
+    <div class="detail-anim" data-animbox>
+      <canvas id="${canvasId}" class="anim-canvas"></canvas>
+      <div class="anim-hud">
+        <button class="chip icon" data-act="play">暂停</button>
+        <button class="chip" data-act="replay">重播</button>
+        <button class="chip" data-act="speed">1×</button>
+        <button class="chip" data-act="full">全屏</button>
+      </div>
+      <div class="anim-progress"><div class="anim-progress-fill"></div></div>
+    </div>
+    ${labConsoleHTML(item)}
+    <div class="detail-section">
+      <h3>实验现象</h3><p>${item.phen}</p>
+    </div>
+    <div class="detail-section">
+      <h3>反应原理</h3><p>${item.principle}</p>
+    </div>
+    <div class="detail-section">
+      <h3>注意事项</h3><p>${item.notes}</p>
+    </div>
+    <div class="detail-section">
+      <h3>考点提示</h3><ul>${item.tips.map(t => `<li>${t}</li>`).join('')}</ul>
+    </div>
+  `;
+}
+
+/* ======================== 渲染清单 ======================== */
+let currentId = null;
+
+function renderList(){
+  const view = document.getElementById('view-list');
+  const land = isLandscapeMode();
+  document.body.classList.toggle('landscape', land);
+
+  const listHTML = DATA.map(g => `
+    <div class="group">
+      <div class="group-head">
+        <h2 class="group-title">${g.title}</h2>
+        <span class="group-sub">${g.subtitle}</span>
+        <span class="group-count">${g.items.length} 个反应</span>
+      </div>
+      ${g.items.map(it => `
+        <div class="reaction-row" data-id="${it.id}">
+          <div class="reaction-eq">${it.eq}${it.adv ? '<span class="adv-badge">进阶</span>' : ''}</div>
+          <div class="reaction-phen">${it.phen}</div>
+        </div>
+      `).join('')}
+    </div>
+  `).join('');
+
+  if(land){
+    view.innerHTML = `
+      <div class="list-pane">
+        <div class="hint-bar">点击反应可查看详析解析</div>
+        <div class="intro-tip">动画自动播放 · 详情页可添加反应物、开启加热条件 · 支持导出 GIF / PNG / Word</div>
+        ${listHTML}
+      </div>
+      <aside class="detail-pane" id="detailPane"></aside>
+    `;
+  } else {
+    view.innerHTML = `
+      <div class="list-pane">
+        <div class="hint-bar">点击反应可查看详析解析</div>
+        <div class="intro-tip">动画自动播放 · 详情页可添加反应物、开启加热条件 · 支持导出 GIF / PNG / Word</div>
+        ${listHTML}
+      </div>
+    `;
+  }
+
+  view.querySelectorAll('.reaction-row').forEach(row => {
+    row.addEventListener('click', () => {
+      const id = row.dataset.id;
+      if(isLandscapeMode()) showInPane(id);
+      else openDetail(id);
+    });
+  });
+
+  if(land){
+    if(!currentId || !ALL_ITEMS.find(x => x.id === currentId)){
+      currentId = ALL_ITEMS[0].id;
+    }
+    showInPane(currentId);
+  }
+}
+
+/* ======================== 渲染卡片 ======================== */
+function renderCard(){
+  const el = document.getElementById('view-card');
+  el.innerHTML = `
+    <div class="card-tools">
+      <button class="btn small" id="btnDoc">下载 Word 文档</button>
+      <button class="btn small" id="btnCards">下载章节卡片 ×4</button>
+      <span class="hint">Word 为文本表格排版，图可另存本页生成的 PNG</span>
+    </div>
+    ` + DATA.map(g => `
+    <div class="card-section">
+      <div class="sec-head">
+        <span class="sec-tag">${g.subtitle}</span>
+        <h2 class="sec-title">${g.title}</h2>
+      </div>
+      <table class="card-table">
+        <thead>
+          <tr><th style="width:46%">化学方程式 / 离子方程式</th><th>实验现象</th></tr>
+        </thead>
+        <tbody>
+          ${g.items.map(it => `
+            <tr>
+              <td class="eq">${it.eq}${it.adv ? '<span class="adv-badge">进阶</span>' : ''}</td>
+              <td>${it.phen}</td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    </div>
+  `).join('');
+
+  document.getElementById('btnDoc').addEventListener('click', () => {
+    downloadBlob(buildDocHTML(), '化学必修一第三章-反应与现象总结.doc', 'application/msword');
+  });
+  document.getElementById('btnCards').addEventListener('click', downloadGroupCards);
+}
+
+/* ======================== 视图切换 ======================== */
+function switchView(view){
+  document.querySelectorAll('.tab').forEach(t => {
+    t.classList.toggle('active', t.dataset.view === view);
+  });
+  document.querySelectorAll('.view').forEach(v => {
+    v.classList.toggle('active', v.id === 'view-' + view);
+  });
+  if(view === 'card'){
+    stopAnimation();
+  } else if(view === 'list' && isLandscapeMode() && currentId){
+    showInPane(currentId);
+  }
+}
+document.querySelectorAll('.tab').forEach(t => {
+  t.addEventListener('click', () => switchView(t.dataset.view));
+});
+
+/* ======================== 主题 ======================== */
+const htmlEl = document.documentElement;
+const themeSelect = document.getElementById('themeSelect');
+const btnDark = document.getElementById('btnDark');
+
+function applyTheme(theme, dark){
+  htmlEl.dataset.theme = theme;
+  htmlEl.dataset.dark = dark ? 'true' : 'false';
+  themeSelect.value = theme;
+  btnDark.textContent = dark ? '亮色' : '暗色';
+  try{
+    localStorage.setItem('chem-theme', theme);
+    localStorage.setItem('chem-dark', dark ? 'true' : 'false');
+  }catch(e){}
+}
+
+(function initTheme(){
+  let theme = 'blue', dark = false;
+  try{
+    theme = localStorage.getItem('chem-theme') || 'blue';
+    dark = localStorage.getItem('chem-dark') === 'true';
+  }catch(e){}
+  applyTheme(theme, dark);
+})();
+
+themeSelect.addEventListener('change', () => {
+  applyTheme(themeSelect.value, htmlEl.dataset.dark === 'true');
+});
+btnDark.addEventListener('click', () => {
+  const dark = htmlEl.dataset.dark === 'true';
+  applyTheme(htmlEl.dataset.theme, !dark);
+});
+
+/* ======================== 横屏右栏 ======================== */
+function showInPane(id){
+  const item = ALL_ITEMS.find(x => x.id === id);
+  if(!item) return;
+  currentId = id;
+
+  document.querySelectorAll('#view-list .reaction-row').forEach(r => {
+    r.classList.toggle('active', r.dataset.id === id);
+  });
+
+  const pane = document.getElementById('detailPane');
+  if(!pane) return;
+  pane.innerHTML = detailHTML('paneCanvas', item);
+  bindBoxEvents(pane, 'paneCanvas', item);
+
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      startAnimation(document.getElementById('paneCanvas'), item);
+    });
+  });
+}
+
+/* ======================== 竖屏模态框 ======================== */
+let currentDetail = null;
+
+function openDetail(id){
+  const item = ALL_ITEMS.find(x => x.id === id);
+  if(!item) return;
+  currentDetail = item;
+
+  document.getElementById('detailTag').textContent = item.group.title;
+  const body = document.getElementById('modalBody');
+  body.innerHTML = detailHTML('detailCanvas', item);
+  bindBoxEvents(body, 'detailCanvas', item);
+
+  document.getElementById('detailMask').classList.add('open');
+
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      startAnimation(document.getElementById('detailCanvas'), item);
+    });
+  });
+}
+
+function closeDetail(){
+  document.getElementById('detailMask').classList.remove('open');
+  stopAnimation();
+  currentDetail = null;
+}
+
+document.getElementById('detailClose').addEventListener('click', closeDetail);
+document.getElementById('detailMask').addEventListener('click', e => {
+  if(e.target === e.currentTarget) closeDetail();
+});
+
+/* ======================== 全屏观看 ======================== */
+let fsItem = null;
+
+function openFullscreen(item, sourceCanvasId){
+  const mask = document.getElementById('fsMask');
+  document.getElementById('fsBody').innerHTML = `
+    <div class="fs-stage">
+      <div class="fs-anim" data-animbox>
+        <canvas id="fsCanvas" class="anim-canvas"></canvas>
+        <div class="anim-hud">
+          <button class="chip icon" data-act="play">暂停</button>
+          <button class="chip" data-act="replay">重播</button>
+          <button class="chip" data-act="speed">1×</button>
+          <button class="chip icon" data-act="gif">GIF</button>
+          <button class="chip icon" data-act="shot">截图</button>
+        </div>
+        <div class="anim-progress"><div class="anim-progress-fill"></div></div>
+      </div>
+      <div class="fs-topbar">
+        <span class="fs-title" id="fsTitle"></span>
+        <button class="chip" id="fsLabBtn">实验操作</button>
+        <button class="chip" id="fsClose">退出</button>
+      </div>
+      <div class="fs-lab" id="fsLab">${labConsoleHTML(item)}</div>
+    </div>`;
+  document.getElementById('fsTitle').textContent = item.eq;
+  mask.classList.add('open');
+  fsItem = item;
+
+  const src = engines.get(sourceCanvasId);
+  if(src){
+    src.playing = false;
+    if(src.playBtn) src.playBtn.textContent = '播放';
+  }
+
+  document.getElementById('fsClose').addEventListener('click', closeFullscreen);
+  document.getElementById('fsLabBtn').addEventListener('click', () => {
+    document.getElementById('fsLab').classList.toggle('open');
+  });
+
+  const body = document.getElementById('fsBody');
+  bindBoxEvents(body, 'fsCanvas', item);
+
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      startAnimation(document.getElementById('fsCanvas'), item);
+    });
+  });
+
+  try{ if(mask.requestFullscreen) mask.requestFullscreen().catch(() => {}); }catch(e){}
+}
+
+function closeFullscreen(){
+  const mask = document.getElementById('fsMask');
+  mask.classList.remove('open');
+  stopAnimation('fsCanvas');
+  fsItem = null;
+  if(document.fullscreenElement){
+    try{ document.exitFullscreen(); }catch(e){}
+  }
+  /* 恢复源视图动画 */
+  if(currentId){
+    if(isLandscapeMode()) showInPane(currentId);
+    else if(currentDetail) openDetail(currentDetail.id);
+  }
+}
+
+document.addEventListener('keydown', e => {
+  if(e.key === 'Escape' && document.getElementById('fsMask').classList.contains('open')){
+    closeFullscreen();
+  }
+});
+document.addEventListener('fullscreenchange', () => {
+  if(!document.fullscreenElement && document.getElementById('fsMask').classList.contains('open')){
+    closeFullscreen();
+  }
+});
+
+/* ======================== 导出工具（纯本地，无网络依赖） ======================== */
+function downloadBlob(content, filename, mime){
+  const blob = content instanceof Blob
+    ? content
+    : new Blob(['\ufeff' + content], { type: mime || 'text/html' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 800);
+}
+
+function downloadDataURL(dataURL, filename){
+  const a = document.createElement('a');
+  a.href = dataURL; a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => a.remove(), 800);
+}
+
+/* Word 文档：方程式、现象、原理、注意事项本就是文本，用表格排版，无需图片 */
+function buildDocHTML(){
+  const rows = DATA.map(g => `
+    <h2 style="color:#26456e;margin:16px 0 6px;font-size:13pt">${g.title} · ${g.subtitle}</h2>
+    <table border="1" cellspacing="0" cellpadding="5" style="border-collapse:collapse;width:100%;font-size:10pt">
+      <tr style="background:#dce8f4;font-weight:bold">
+        <th style="width:24%">化学方程式</th>
+        <th style="width:26%">实验现象</th>
+        <th style="width:28%">反应原理</th>
+        <th style="width:22%">注意事项</th>
+      </tr>
+      ${g.items.map(it => `
+        <tr>
+          <td><b>${it.eq}</b>${it.adv ? '<br><i style="color:#5b7189">（进阶）</i>' : ''}</td>
+          <td>${it.phen}</td>
+          <td>${it.principle}</td>
+          <td>${it.notes}</td>
+        </tr>`).join('')}
+    </table>`).join('');
+
+  return `<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<title>第三章 · 物质的性质与转化</title>
+<!--[if gte mso 9]><xml><w:WordDocument><w:View>Print</w:View><w:Zoom>100</w:Zoom></w:WordDocument></xml><![endif]-->
+<style>
+@page{size:A4;margin:1.8cm}
+body{font-family:'宋体','SimSun',serif;font-size:10.5pt;color:#1c2a3a;line-height:1.6}
+h1{font-size:16pt;color:#26456e;border-bottom:2px solid #26456e;padding-bottom:6px}
+p.meta{color:#5b7189;font-size:9pt}
+</style>
+</head>
+<body>
+<h1>第三章 · 物质的性质与转化</h1>
+<p class="meta">鲁科版 · 化学必修第一册 · 共 35 个反应（含课本进阶反应） · 由学习网页导出</p>
+${rows}
+</body></html>`;
+}
+
+/* 自绘卡片（离屏 canvas，跟随当前主题色） */
+function wrapText(ctx, text, maxW){
+  const out = [];
+  let line = '';
+  for(const ch of text){
+    if(ctx.measureText(line + ch).width > maxW){ out.push(line); line = ch; }
+    else line += ch;
+  }
+  if(line) out.push(line);
+  return out;
+}
+
+function renderCardToCanvas(title, sub, lines){
+  const W = 640, pad = 26, dpr = 2;
+  const dark = document.documentElement.dataset.dark === 'true';
+  const accent = (getComputedStyle(document.documentElement).getPropertyValue('--accent') || '#26456e').trim();
+
+  const cv = document.createElement('canvas');
+  const ctx = cv.getContext('2d');
+  ctx.font = '15px "PingFang SC","Microsoft YaHei",sans-serif';
+  const kWidth = 96;
+  const linesW = lines.map(([k, v]) => wrapText(ctx, v, W - pad * 2 - kWidth));
+  const headH = 84;
+  const rowH = linesW.reduce((s, ls, i) => s + Math.max(ls.length, 1) * 22 + 14, 0);
+  const H = headH + rowH + pad + 24;
+
+  cv.width = W * dpr; cv.height = H * dpr;
+  ctx.scale(dpr, dpr);
+  ctx.font = '15px "PingFang SC","Microsoft YaHei",sans-serif';
+
+  ctx.fillStyle = dark ? '#152132' : '#fbfdff';
+  ctx.fillRect(0, 0, W, H);
+
+  ctx.fillStyle = accent;
+  ctx.fillRect(pad, pad, 4, 30);
+  ctx.fillStyle = dark ? '#dce8f5' : '#1c2a3a';
+  ctx.font = 'bold 21px "PingFang SC","Microsoft YaHei",sans-serif';
+  ctx.fillText(title, pad + 14, pad + 23);
+  ctx.fillStyle = dark ? '#8fa5ba' : '#5b7189';
+  ctx.font = '12px "PingFang SC","Microsoft YaHei",sans-serif';
+  ctx.fillText(sub, pad + 14, pad + 42);
+
+  ctx.strokeStyle = dark ? '#26394e' : '#c5d7e8';
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.moveTo(pad, headH - 14);
+  ctx.lineTo(W - pad, headH - 14);
+  ctx.stroke();
+
+  let y = headH;
+  lines.forEach(([k, v], i) => {
+    ctx.fillStyle = accent;
+    ctx.font = 'bold 14px "PingFang SC","Microsoft YaHei",sans-serif';
+    ctx.fillText(k, pad, y + 16);
+    ctx.fillStyle = dark ? '#dce8f5' : '#1c2a3a';
+    ctx.font = '13px "PingFang SC","Microsoft YaHei",sans-serif';
+    const ls = linesW[i];
+    ls.forEach((ln, j) => ctx.fillText(ln, pad + kWidth, y + 16 + j * 22));
+    y += Math.max(ls.length, 1) * 22 + 14;
+  });
+
+  ctx.fillStyle = dark ? '#6b8299' : '#8ea3ba';
+  ctx.font = '11px "PingFang SC","Microsoft YaHei",sans-serif';
+  ctx.fillText('鲁科版 · 化学必修第一册 · 第三章', W - pad, H - 14, W - pad * 2);
+
+  return cv;
+}
+
+function downloadReactionCard(item){
+  const cv = renderCardToCanvas(item.eq, item.group.title + ' · ' + item.group.subtitle, [
+    ['实验现象', item.phen],
+    ['反应原理', item.principle],
+    ['注意事项', item.notes],
+    ['考点提示', item.tips.join('；')]
+  ]);
+  downloadDataURL(cv.toDataURL('image/png'), '反应卡片-' + item.id + '.png');
+}
+
+function downloadGroupCards(){
+  DATA.forEach((g, i) => {
+    setTimeout(() => {
+      const cv = renderCardToCanvas(g.title, g.subtitle, g.items.map(it => [it.eq, it.phen]));
+      downloadDataURL(cv.toDataURL('image/png'), '复习卡片-' + g.id + '.png');
+    }, i * 450);
+  });
+}
+
+/* ===== GIF 动图导出（自写 GIF89a：流行色量化 + LZW，零依赖） ===== */
+function buildPalette(bins){
+  const top = [...bins.entries()].sort((a, b) => b[1] - a[1]).slice(0, 255);
+  const colors = Math.max(2, Math.min(255, top.length));
+  let bits = 1;
+  while((1 << bits) < colors) bits++;
+  const pal = new Uint8Array((1 << bits) * 3);
+  for(let i = 0; i < colors && i < top.length; i++){
+    const k = top[i][0];
+    pal[i * 3] = (((k >> 10) & 31) << 3) | 4;
+    pal[i * 3 + 1] = (((k >> 5) & 31) << 3) | 4;
+    pal[i * 3 + 2] = ((k & 31) << 3) | 4;
+  }
+  const lut = new Uint8Array(32768);
+  for(let r = 0; r < 32; r++) for(let g = 0; g < 32; g++) for(let b = 0; b < 32; b++){
+    const rr = (r << 3) | 4, gg = (g << 3) | 4, bb = (b << 3) | 4;
+    let bi = 0, bd = 1e9;
+    for(let p = 0; p < colors; p++){
+      const dr = rr - pal[p * 3], dg = gg - pal[p * 3 + 1], db = bb - pal[p * 3 + 2];
+      const d = dr * dr + dg * dg + db * db;
+      if(d < bd){ bd = d; bi = p; }
+    }
+    lut[(r << 10) | (g << 5) | b] = bi;
+  }
+  return { pal, lut, bits };
+}
+
+function lzwEncode(idx, minBits, out){
+  const clear = 1 << minBits, end = clear + 1;
+  let codeSize = minBits + 1, nextCode = end + 1;
+  let dict = new Map();
+  let bitBuf = 0, bitCnt = 0;
+  const emit = code => {
+    bitBuf |= code << bitCnt;
+    bitCnt += codeSize;
+    while(bitCnt >= 8){ out.push(bitBuf & 255); bitBuf >>>= 8; bitCnt -= 8; }
+  };
+  emit(clear);
+  let cur = idx[0];
+  for(let i = 1; i < idx.length; i++){
+    const key = (cur << 8) | idx[i];
+    if(dict.has(key)){
+      cur = dict.get(key);
+    } else {
+      emit(cur);
+      if(nextCode === 4096){
+        /* 表满：发 clear 重置 */
+        emit(clear);
+        dict = new Map();
+        nextCode = end + 1;
+        codeSize = minBits + 1;
+      } else {
+        /* 码长在插入前用旧值检查，与标准解码器计数一致 */
+        if(nextCode >= (1 << codeSize) && codeSize < 12) codeSize++;
+        dict.set(key, nextCode++);
+      }
+      cur = idx[i];
+    }
+  }
+  emit(cur);
+  emit(end);
+  if(bitCnt > 0) out.push(bitBuf & 255);
+}
+
+function buildGIF(frames, W, H, delay){
+  const out = [0x47, 0x49, 0x46, 0x38, 0x39, 0x61,
+    W & 255, W >> 8, H & 255, H >> 8, 0x70, 0, 0,
+    0x21, 0xFF, 0x0B, 0x4E, 0x45, 0x54, 0x53, 0x43, 0x41, 0x50, 0x45,
+    0x32, 0x2E, 0x30, 3, 1, 0, 0, 0];
+  for(const f of frames){
+    out.push(0x21, 0xF9, 4, 0, delay & 255, delay >> 8, 0, 0);
+    out.push(0x2C, 0, 0, 0, 0, W & 255, W >> 8, H & 255, H >> 8);
+    out.push(0x80 | (f.bits - 1));
+    out.push(...f.pal);
+    out.push(f.bits);
+    const data = [];
+    lzwEncode(f.idx, f.bits, data);
+    for(let i = 0; i < data.length; i += 255){
+      const n = Math.min(255, data.length - i);
+      out.push(n, ...data.slice(i, i + n));
+    }
+    out.push(0);
+  }
+  out.push(0x3B);
+  return new Uint8Array(out);
+}
+
+async function exportGIF(item, btn){
+  const W = 480, H = 270;
+  const cv = document.createElement('canvas');
+  cv.width = W; cv.height = H;
+  const ctx = cv.getContext('2d');
+  const anim = item.anim;
+  const dur = anim.duration || 5200;
+  const fps = 12;
+  const steps = Math.round(dur / 1000 * fps);
+  const cond = condInfo(item);
+  const eng = { heat: cond.needsHeat, extra: 0, drops: [],
+    needsHeat: cond.needsHeat, condWord: cond.word };
+  const tOf = i => Math.min(i / steps, 1);
+
+  const orig = btn ? btn.textContent : '';
+  if(btn){ btn.disabled = true; btn.textContent = '生成中…'; }
+  await new Promise(r => setTimeout(r, 30));
+
+  /* 第一遍：渲染 + 采样颜色分布 */
+  const bins = new Map();
+  for(let i = 0; i <= steps + 3; i++){
+    renderFrame(ctx, W, H, tOf(i), anim, eng);
+    const px = ctx.getImageData(0, 0, W, H).data;
+    for(let p = 0; p < px.length; p += 16){
+      const k = ((px[p] >> 3) << 10) | ((px[p + 1] >> 3) << 5) | (px[p + 2] >> 3);
+      bins.set(k, (bins.get(k) || 0) + 1);
+    }
+  }
+
+  /* 建全局调色板，第二遍：渲染 + 索引 + 编码 */
+  const q = buildPalette(bins);
+  const frames = [];
+  for(let i = 0; i <= steps + 3; i++){
+    renderFrame(ctx, W, H, tOf(i), anim, eng);
+    const px = ctx.getImageData(0, 0, W, H).data;
+    const idx = new Uint8Array(W * H);
+    for(let p = 0, j = 0; p < px.length; p += 4, j++){
+      idx[j] = q.lut[((px[p] >> 3) << 10) | ((px[p + 1] >> 3) << 5) | (px[p + 2] >> 3)];
+    }
+    frames.push({ idx, pal: q.pal, bits: q.bits });
+  }
+
+  const gif = buildGIF(frames, W, H, Math.round(1000 / fps));
+  downloadBlob(new Blob([gif], { type: 'image/gif' }), '反应动画-' + item.id + '.gif');
+  if(btn){ btn.disabled = false; btn.textContent = orig || '保存 GIF 动图'; }
+}
+
+/* ======================== 动画引擎 ======================== */
+const engines = new Map();
+
+function makeEngine(canvas, item){
+  const cond = condInfo(item);
+  return {
+    canvas, item, anim: item.anim, raf: null,
+    playing: true, speed: 1, t: 0, last: 0,
+    heat: false, extra: 0, drops: [],
+    needsHeat: cond.needsHeat, condWord: cond.word,
+    box: null, fill: null, playBtn: null, speedBtn: null,
+    heatBtn: null, statusEl: null
+  };
+}
+
+function syncControls(eng){
+  if(eng.heatBtn){
+    eng.heatBtn.classList.toggle('on', eng.heat);
+    eng.heatBtn.textContent = eng.heat
+      ? (eng.needsHeat ? '关闭' + eng.condWord : '停止加热')
+      : (eng.needsHeat ? '开启' + eng.condWord : '加热加速');
+  }
+  if(eng.statusEl){
+    if(eng.needsHeat && !eng.heat){
+      eng.statusEl.textContent = '等待' + eng.condWord + '…（点击条件按钮开始）';
+    } else {
+      eng.statusEl.textContent = '反应进行中' + (eng.extra ? ' · 已加反应物 ×' + eng.extra : '');
+    }
+  }
+}
+
+function seekAnim(eng, ratio){
+  eng.t = clamp(ratio, 0, 1) * 1.3;
+  if(eng.needsHeat && !eng.heat) eng.t = 0.06;
+}
+
+function bindBoxEvents(container, canvasId, item){
+  if(!container) return;
+  const cv = document.getElementById(canvasId);
+
+  container.querySelectorAll('[data-act]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const eng = engines.get(canvasId);
+      if(!eng) return;
+      const act = btn.dataset.act;
+      if(act === 'play'){
+        eng.playing = !eng.playing;
+        btn.textContent = eng.playing ? '暂停' : '播放';
+      } else if(act === 'replay'){
+        eng.t = 0; eng.extra = 0; eng.drops = [];
+        eng.heat = false; eng.playing = true;
+        const pb = eng.box ? eng.box.querySelector('[data-act="play"]') : null;
+        if(pb) pb.textContent = '暂停';
+        syncControls(eng);
+      } else if(act === 'speed'){
+        eng.speed = eng.speed === 0.5 ? 1 : eng.speed === 1 ? 2 : 0.5;
+        btn.textContent = eng.speed + '×';
+      } else if(act === 'full'){
+        openFullscreen(item, canvasId);
+      } else if(act === 'shot'){
+        const eng = engines.get(canvasId);
+        if(eng && eng.canvas.toDataURL){
+          downloadDataURL(eng.canvas.toDataURL('image/png'), '动画截图-' + item.id + '.png');
+        }
+      } else if(act === 'card'){
+        downloadReactionCard(item);
+      } else if(act === 'gif'){
+        exportGIF(item, btn);
+      }
+    });
+  });
+
+  container.querySelectorAll('[data-re]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const eng = engines.get(canvasId);
+      if(!eng) return;
+      eng.drops.push({
+        frac: 0.24 + Math.random() * 0.52,
+        color: reagentColor(btn.dataset.re),
+        t0: performance.now(),
+        size: 3.5 + Math.random() * 2
+      });
+    });
+  });
+
+  const heatBtn = container.querySelector('[data-cond="heat"]');
+  if(heatBtn){
+    heatBtn.addEventListener('click', () => {
+      const eng = engines.get(canvasId);
+      if(!eng) return;
+      eng.heat = !eng.heat;
+      if(eng.heat && eng.needsHeat) eng.t = 0.06;
+      syncControls(eng);
+    });
+  }
+
+  const prog = container.querySelector('.anim-progress');
+  if(prog){
+    const onSeek = e => {
+      const eng = engines.get(canvasId);
+      if(!eng) return;
+      const r = prog.getBoundingClientRect();
+      seekAnim(eng, (e.clientX - r.left) / r.width);
+    };
+    prog.addEventListener('pointerdown', onSeek);
+    prog.addEventListener('mousedown', onSeek);
+  }
+
+  if(cv){
+    cv.addEventListener('click', () => {
+      const eng = engines.get(canvasId);
+      if(!eng) return;
+      eng.playing = !eng.playing;
+      if(eng.playBtn) eng.playBtn.textContent = eng.playing ? '暂停' : '播放';
+    });
+  }
+}
+
+function startAnimation(canvas, item){
+  if(!canvas || !item || !item.anim) return;
+  const id = canvas.id || ('cv_' + Math.random().toString(36).slice(2));
+  canvas.id = id;
+
+  const old = engines.get(id);
+  if(old){ cancelAnimationFrame(old.raf); engines.delete(id); }
+
+  const eng = makeEngine(canvas, item);
+  engines.set(id, eng);
+
+  const container = canvas.closest('[data-animbox]')
+    ? canvas.closest('[data-animbox]').parentElement
+    : canvas.parentElement;
+  eng.box = container ? container.querySelector('[data-animbox]') : null;
+  eng.fill = eng.box ? eng.box.querySelector('.anim-progress-fill') : null;
+  eng.playBtn = eng.box ? eng.box.querySelector('[data-act="play"]') : null;
+  eng.speedBtn = eng.box ? eng.box.querySelector('[data-act="speed"]') : null;
+  eng.heatBtn = container ? container.querySelector('[data-cond="heat"]') : null;
+  eng.statusEl = container ? container.querySelector('.lab-status b') : null;
+
+  eng.last = performance.now();
+  syncControls(eng);
+  if(eng.playBtn) eng.playBtn.textContent = '暂停';
+
+  function loop(now){
+    if(!engines.has(id)) return;
+    const dt = Math.min(now - eng.last, 80);
+    eng.last = now;
+
+    if(eng.playing){
+      if(eng.needsHeat && !eng.heat){
+        eng.t = 0.06 + 0.02 * Math.sin(now / 450);
+      } else {
+        const duration = (eng.anim.duration || 5200) / eng.speed;
+        eng.t = (eng.t + dt / duration) % 1.3;
+      }
+    }
+
+    const rect = canvas.getBoundingClientRect();
+    const dpr = window.devicePixelRatio || 1;
+    const w = Math.round(rect.width * dpr), h = Math.round(rect.height * dpr);
+    if(canvas.width !== w || canvas.height !== h){
+      canvas.width = w; canvas.height = h;
+    }
+    const ctx = canvas.getContext('2d');
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    renderFrame(ctx, rect.width, rect.height, Math.min(eng.t, 1), eng.anim, eng);
+
+    if(eng.fill) eng.fill.style.width = (Math.min(eng.t, 1) * 100).toFixed(1) + '%';
+    eng.raf = requestAnimationFrame(loop);
+  }
+  eng.raf = requestAnimationFrame(loop);
+}
+
+function stopAnimation(target){
+  if(target){
+    const id = typeof target === 'string' ? target : target.id;
+    const eng = engines.get(id);
+    if(eng){ cancelAnimationFrame(eng.raf); engines.delete(id); }
+    return;
+  }
+  engines.forEach(eng => cancelAnimationFrame(eng.raf));
+  engines.clear();
+}
+
+function stageAt(stages, t){
+  let i = 0;
+  for(let k = 0; k < stages.length; k++){
+    if(t >= stages[k].t) i = k;
+  }
+  const cur = stages[i];
+  const nxt = stages[Math.min(i+1, stages.length-1)];
+  const span = nxt.t - cur.t;
+  const local = span > 1e-6 ? clamp((t - cur.t)/span, 0, 1) : 1;
+  return {
+    color: mixHex(cur.color, nxt.color, local),
+    amount: cur.amount + (nxt.amount - cur.amount) * local
+  };
+}
+
+function renderFrame(ctx, W, H, t, a, eng){
+  const isDark = document.documentElement.dataset.dark === 'true';
+  const canvasBg = isDark ? '#0d1622' : '#fbfdff';
+  const beakerLine = isDark ? '#5a7a98' : '#8fa8c4';
+  const labelColor = isDark ? '#6b8299' : '#8ea3ba';
+  const heat = !!(eng && eng.heat);
+
+  ctx.clearRect(0, 0, W, H);
+  ctx.fillStyle = canvasBg;
+  ctx.fillRect(0, 0, W, H);
+
+  const bw = Math.min(W * 0.5, 280);
+  const bh = Math.min(H * 0.6, 430);
+  const bx = (W - bw) / 2;
+  const by = H * 0.16;
+  const x1 = bx + bw;
+  const y1 = by + bh;
+
+  const level = clamp(a.level ?? 0.58, 0.08, 0.95);
+  const ltop = by + bh * (1 - level);
+  const lbot = y1;
+
+  /* 裁剪烧杯内部 */
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(bx, by);
+  ctx.lineTo(bx, y1 - 10);
+  ctx.quadraticCurveTo(bx, y1, bx + 10, y1);
+  ctx.lineTo(x1 - 10, y1);
+  ctx.quadraticCurveTo(x1, y1, x1, y1 - 10);
+  ctx.lineTo(x1, by);
+  ctx.closePath();
+  ctx.clip();
+
+  /* 上方气体 */
+  if(a.gas){
+    const gs = a.gas.start ?? 0.1;
+    const gt = clamp((t - gs) / (1 - gs), 0, 1);
+    const base = a.gas.alpha ?? 0.5;
+    const alpha0 = (a.gas.mode === 'fade') ? (1 - gt) * base : gt * base;
+    const alpha = alpha0 * (heat ? 1.5 : 1);
+    if(alpha > 0.01 && ltop - by > 1){
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = a.gas.color || '#cbd5e1';
+      ctx.fillRect(bx, by, bw, ltop - by);
+      ctx.globalAlpha = 1;
+    }
+  }
+
+  /* 液体 */
+  const et = easeInOut(clamp(t * (heat ? 1.35 : 1), 0, 1));
+  const lc = mixHex(a.liquidFrom || '#dbe8f5', a.liquidTo || a.liquidFrom || '#dbe8f5', et);
+  ctx.fillStyle = lc;
+  ctx.fillRect(bx, ltop, bw, lbot - ltop);
+
+  /* 液面波纹 */
+  ctx.strokeStyle = shade(a.liquidTo || a.liquidFrom || '#dbe8f5', -18);
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  for(let x = bx; x <= x1; x += 4){
+    const y = ltop + Math.sin((x - bx) * 0.18 + t * 8) * 1.6;
+    if(x === bx) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+  }
+  ctx.stroke();
+
+  /* 沉淀 */
+  if(a.precipitate){
+    const stages = a.precipitate.stages || [{ t:0, color:'#ffffff', amount: a.precipitate.amount ?? 0.3 }];
+    const st = stageAt(stages, t);
+    const extraBoost = eng ? Math.min(eng.extra * 0.09, 0.3) : 0;
+    const amt = clamp(st.amount + extraBoost, 0, 1);
+    const ph = (lbot - ltop) * amt;
+    if(ph > 0.5){
+      ctx.fillStyle = st.color;
+      ctx.fillRect(bx, lbot - ph, bw, ph);
+      ctx.strokeStyle = shade(st.color, -38);
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.moveTo(bx, lbot - ph);
+      ctx.lineTo(x1, lbot - ph);
+      ctx.stroke();
+      ctx.fillStyle = shade(st.color, -22);
+      for(let i = 0; i < 26; i++){
+        const px = bx + ((i * 97 + 13) % 100) / 100 * bw;
+        const py = lbot - ph + ((i * 53 + 7) % 100) / 100 * Math.max(ph, 1);
+        ctx.beginPath();
+        ctx.arc(px, py, 1.7, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+  }
+
+  /* 气泡 */
+  if(a.bubbles){
+    const rate = Math.round(
+      (a.bubbles.rate ?? 7) * (heat ? 1.8 : 1) + (eng ? eng.extra * 2 : 0)
+    );
+    const fill = a.bubbles.color || '#ffffff';
+    const stroke = a.bubbles.stroke || 'rgba(70,110,160,0.55)';
+    const bubbleSpeed = heat ? 2.2 : 1.8;
+    for(let i = 0; i < rate; i++){
+      const phase = ((t * bubbleSpeed + i / rate) % 1);
+      const px = bx + 16 + ((i * 37 + 11) % 100) / 100 * (bw - 32);
+      const py = lbot - 6 - (lbot - ltop - 8) * phase;
+      const r = 2.6 + (i % 3) * 1.2;
+      ctx.beginPath();
+      ctx.arc(px, py, r, 0, Math.PI * 2);
+      ctx.fillStyle = fill;
+      ctx.fill();
+      ctx.lineWidth = 1;
+      ctx.strokeStyle = stroke;
+      ctx.stroke();
+    }
+  }
+
+  /* 用户添加的反应物下落粒子 */
+  if(eng && eng.drops.length){
+    const nowMs = performance.now();
+    const fallScale = 300 * (H / 230);
+    eng.drops = eng.drops.filter(d => {
+      const el = (nowMs - d.t0) / 1000;
+      const y = (by - 24) + el * el * fallScale;
+      if(y >= ltop - 2){
+        eng.extra = Math.min(eng.extra + 1, 4);
+        syncControls(eng);
+        return false;
+      }
+      ctx.fillStyle = d.color;
+      ctx.globalAlpha = 0.92;
+      ctx.beginPath();
+      ctx.arc(bx + d.frac * bw, Math.min(y, ltop - 4), d.size, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.globalAlpha = 1;
+      return true;
+    });
+  }
+
+  ctx.restore();
+
+  /* 烧杯轮廓 */
+  ctx.strokeStyle = beakerLine;
+  ctx.lineWidth = 2.5;
+  ctx.lineJoin = 'round';
+  ctx.beginPath();
+  ctx.moveTo(bx, by);
+  ctx.lineTo(bx, y1 - 10);
+  ctx.quadraticCurveTo(bx, y1, bx + 10, y1);
+  ctx.lineTo(x1 - 10, y1);
+  ctx.quadraticCurveTo(x1, y1, x1, y1 - 10);
+  ctx.lineTo(x1, by);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(bx - 7, by);
+  ctx.lineTo(x1 + 7, by);
+  ctx.stroke();
+
+  /* 火焰（待加热反应未开启条件时不显示） */
+  const flameAllowed = !eng || !eng.needsHeat || heat;
+  if(a.flame && flameAllowed){
+    const ft = clamp(t * 2, 0, 1);
+    const cx = bx + bw / 2;
+    const baseY = by - 2;
+    const maxH = a.flame.h ?? 50;
+    const flicker = 0.85 + 0.15 * Math.sin(t * 30);
+    for(let i = 0; i < 5; i++){
+      const fx = cx + (i - 2) * 15;
+      const fh = maxH * ft * flicker * (0.55 + 0.45 * Math.sin(t * 18 + i * 1.3) ** 2);
+      ctx.beginPath();
+      ctx.moveTo(fx - 9, baseY);
+      ctx.quadraticCurveTo(fx - 5, baseY - fh * 0.55, fx, baseY - fh);
+      ctx.quadraticCurveTo(fx + 5, baseY - fh * 0.55, fx + 9, baseY);
+      ctx.closePath();
+      ctx.fillStyle = a.flame.color || '#f59e0b';
+      ctx.globalAlpha = 0.85;
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+
+    if(a.smoke){
+      ctx.fillStyle = a.smoke;
+      ctx.globalAlpha = 0.38 * ft;
+      for(let i = 0; i < 7; i++){
+        const sx = cx + (i - 3) * 11 + Math.sin(t * 4 + i) * 8;
+        const sy = baseY - maxH - 18 - i * 8 - t * 14;
+        ctx.beginPath();
+        ctx.arc(sx, sy, 7 + i * 1.4, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+    }
+  }
+
+  /* 底部加热火焰（开启加热且反应本身无火焰时） */
+  if(heat && !a.flame && flameAllowed){
+    const cx = bx + bw / 2;
+    for(let i = 0; i < 4; i++){
+      const fx = cx + (i - 1.5) * 22;
+      const fh = 15 + 7 * Math.sin(t * 22 + i * 1.7);
+      ctx.beginPath();
+      ctx.moveTo(fx - 7, y1 + 3);
+      ctx.quadraticCurveTo(fx - 2, y1 + 3 + fh * 0.5, fx, y1 + 3 + fh);
+      ctx.quadraticCurveTo(fx + 2, y1 + 3 + fh * 0.5, fx + 7, y1 + 3);
+      ctx.closePath();
+      ctx.fillStyle = i % 2 ? '#f0a83a' : '#e2a13a';
+      ctx.globalAlpha = 0.9;
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    /* 石棉网 / 三脚架 */
+    ctx.strokeStyle = beakerLine;
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(bx - 14, y1 + 32);
+    ctx.lineTo(bx + bw + 14, y1 + 32);
+    ctx.moveTo(bx - 14, y1 + 32);
+    ctx.lineTo(bx - 22, y1 + 44);
+    ctx.moveTo(bx + bw + 14, y1 + 32);
+    ctx.lineTo(bx + bw + 22, y1 + 44);
+    ctx.stroke();
+  }
+
+  /* 标签 */
+  if(a.label){
+    ctx.fillStyle = labelColor;
+    ctx.font = '12px "PingFang SC","Microsoft YaHei",sans-serif';
+    const labelText = (eng && eng.needsHeat && !heat)
+      ? ('等待' + eng.condWord + '…')
+      : a.label;
+    ctx.fillText(labelText, 14, H - 12);
+  }
+}
+
+/* ======================== 练习题 ======================== */
+function newQuiz(){
+  const picked = [...ALL_ITEMS].sort(() => Math.random() - 0.5).slice(0, 6);
+  const qs = picked.map(item => {
+    const others = ALL_ITEMS.filter(x => x.id !== item.id).sort(() => Math.random() - 0.5).slice(0, 3);
+    const opts = [item.phen, ...others.map(x => x.phen)].sort(() => Math.random() - 0.5);
+    return { q: item.eq, opts, answer: item.phen };
+  });
+  renderQuiz(qs);
+}
+
+function renderQuiz(qs){
+  const list = document.getElementById('quizList');
+  list.innerHTML = '';
+  qs.forEach((q, qi) => {
+    const div = document.createElement('div');
+    div.className = 'quiz-item';
+    let html = `<div class="q-text"><span class="q-num">${qi+1}.</span>${q.q}</div><div class="options">`;
+    q.opts.forEach((opt, oi) => {
+      html += `<label class="opt" data-opt="${oi}">
+        <input type="radio" name="q${qi}" value="${oi}">
+        <span>${opt}</span>
+      </label>`;
+    });
+    html += `</div><div class="feedback" id="fb${qi}"></div>`;
+    div.innerHTML = html;
+    list.appendChild(div);
+  });
+
+  list.querySelectorAll('input[type=radio]').forEach(inp => {
+    inp.addEventListener('change', function(){
+      const qi = parseInt(this.name.replace('q',''));
+      const q = qs[qi];
+      const chosen = q.opts[parseInt(this.value)];
+      const fb = document.getElementById('fb' + qi);
+      const item = this.closest('.quiz-item');
+      item.querySelectorAll('.opt').forEach(o => o.classList.remove('correct','wrong'));
+
+      const label = this.closest('.opt');
+      if(chosen === q.answer){
+        label.classList.add('correct');
+        fb.textContent = '正确';
+        fb.className = 'feedback ok';
+      } else {
+        label.classList.add('wrong');
+        item.querySelectorAll('.opt').forEach(o => {
+          if(o.querySelector('span').textContent === q.answer){
+            o.classList.add('correct');
+          }
+        });
+        fb.textContent = '不正确，正确答案已用绿色标出';
+        fb.className = 'feedback no';
+      }
+    });
+  });
+}
+
+document.getElementById('btnQuiz').addEventListener('click', newQuiz);
+
+/* ======================== 启动 ======================== */
+renderList();
+renderCard();
+newQuiz();
+
+let resizeTimer;
+window.addEventListener('resize', () => {
+  clearTimeout(resizeTimer);
+  resizeTimer = setTimeout(() => {
+    const wasLand = document.body.classList.contains('landscape');
+    const nowLand = isLandscapeMode();
+    if(wasLand !== nowLand){
+      stopAnimation();
+      closeDetail();
+      renderList();
+      /* 全屏观看保持打开，重启全屏动画 */
+      if(document.getElementById('fsMask').classList.contains('open') && fsItem){
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            startAnimation(document.getElementById('fsCanvas'), fsItem);
+          });
+        });
+      }
+    }
+  }, 200);
+});
+</script>
+</body>
+</html>
