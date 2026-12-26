@@ -1,7 +1,8 @@
 # Powered by DeepSeek（大肥鱼）
 
 **AI智创社第二组作业（20261226）** · 鲁科版化学必修第一册 · 第三章《物质的性质与转化》互动学习网页
-*注：README.txt是最初的自述文件，后来DSH-Go以其为蓝本制作此Markdown*
+
+注：README.txt是最初的自述文件，后来DSH-Go以其为蓝本制作此Markdown
 
 ---
 
